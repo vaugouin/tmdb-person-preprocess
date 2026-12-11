@@ -30,7 +30,13 @@ The container reads the following variables from the host env file (template: [`
 | --- | --- |
 | `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_NAMESPACE` | Database connection (see `citizenphil.py`) |
 | `TMDB_API_DOMAIN_URL`, `TMDB_API_KEY`, `TMDB_API_TOKEN` | TMDb API access, read by the shared `citizenphil.py` but not used by this pipeline (absent from `.env.example`) |
-| `OPENAI_API_KEY` | OpenAI API key for the LLM fallback of `f_countrylookup` (`ask_llm_for_country_code`), switched off by default (`intaskllm = False`) |
+| `ANTHROPIC_API_KEY` | Claude key for the LLM fallback of `f_countrylookup` (`ask_llm_for_country_code`), on by default since 1.0.12. Use a key of the organization that holds the monthly API credit. Without it the fallback switches itself off for the run, after one warning |
+| `PREPROCESS_COUNTRY_LLM` | `0` switches the fallback off (default `1`) |
+| `PREPROCESS_COUNTRY_LLM_MODEL` | Claude model of the fallback (default `claude-opus-5-5`) |
+| `PREPROCESS_COUNTRY_LLM_MAX_CALLS` | Cap on model calls per run (default `2000`); places beyond it keep an empty country until a later run |
+| `PREPROCESS_COUNTRY_LLM_PROVIDER` | `anthropic` (default) or `openai`, the former `gpt-6-luna` path, which then needs `OPENAI_API_KEY` |
+
+**The LLM is the last resort, and it answers each place once.** A place of birth is first looked up in the in-memory dictionary built from `T_WC_COUNTRY` (names in two languages plus `COUNTRY_ALIASES`). Only a miss reaches the model, once per distinct place and per run. A valid two-letter answer (reserved codes such as `EU` rejected) is appended to `COUNTRY_ALIASES`, so every later person born there resolves by dictionary with no call. The run log prints one `LLM alias (<model>): '<place>' -> <code>` line per alias written, the only provenance record, and the server variables `strtmdbpersonpreprocesscountryllmcalls` and `strtmdbpersonpreprocesscountryllmaliasesadded` count the calls and the aliases of the last run.
 | `USER_TIMEZONE` | IANA timezone string, e.g. `Europe/Paris` |
 
 ### Build and run

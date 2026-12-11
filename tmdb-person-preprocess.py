@@ -39,8 +39,24 @@ SETNONCOUNTRYCODES = {"EU", "EZ", "UN", "XK", "ZZ"}
 
 country_lookup_dict: Dict[str, str] = {}
 is_initialized: bool = False
-#intaskllm: bool = True
-intaskllm: bool = False
+# LLM fallback for a place of birth that the alias dictionary does not know (2026-12-11).
+# It runs only on a dictionary miss, once per distinct place, and a valid answer is written back
+# as an alias of T_WC_COUNTRY: every later person born there resolves by dictionary, with no
+# model call. Off from 2025-12 to 2026-12 to avoid any LLM cost; back on now that the calls go
+# to Claude on the owner's monthly Anthropic API credit and the dictionary answers almost all
+# places. PREPROCESS_COUNTRY_LLM=0 switches it off without a rebuild. Without the provider's key
+# in the env file it switches itself off for the run, after one warning.
+intaskllm: bool = os.getenv("PREPROCESS_COUNTRY_LLM", "1") != "0"
+# "anthropic" (default) or "openai" (the former gpt-6-luna path, kept as an escape hatch).
+strcountryllmprovider: str = os.getenv("PREPROCESS_COUNTRY_LLM_PROVIDER", "anthropic").lower()
+strcountryllmanthropicmodel: str = os.getenv("PREPROCESS_COUNTRY_LLM_MODEL", "claude-opus-5-5")
+# Ceiling on model calls per run. A full pass meets every distinct place the dictionary misses,
+# and a place the model cannot place (USSR, "at sea", a typo) is asked again on each full pass:
+# the cap keeps the bill bounded whatever the backlog. Places beyond the cap keep an empty
+# country until a later run reaches them (the weekly full pass reads every person again).
+lngcountryllmmaxcalls: int = int(os.getenv("PREPROCESS_COUNTRY_LLM_MAX_CALLS", "2000"))
+lngcountryllmcalls: int = 0
+lngcountryllmaliasesadded: int = 0
 # Per-row tracing. Left off in production: the loops below run over millions of
 # persons and, under Docker's json-file log driver, one print per row is a
 # blocking write that dominates the runtime and fills the disk with logs.
@@ -73,7 +89,9 @@ lngakapersonchunksize: int = 1000   # ALSO_KNOWN_AS: ALSO_KNOWN_AS is a mediumte
 # would otherwise skip forever. Forgetting to bump it is caught by the periodic full
 # pass below, just later.
 # 2 (2026-11-14): COUNTRY_OF_BIRTH_HISTORIC, the defunct country the place names.
-lngderivationversion: int = 2
+# 3 (2026-12-11): the LLM fallback of f_countrylookup is back on; one full pass sends every
+# place the dictionary misses to it (within PREPROCESS_COUNTRY_LLM_MAX_CALLS).
+lngderivationversion: int = 3
 
 # A full pass is forced when the last one is this old. It is the safety net for
 # everything TIM_UPDATED cannot see: a T_WC_COUNTRY row edited by hand, an alias
@@ -281,7 +299,7 @@ def add_country_alias(country_code: str, alias: str) -> None:
 def f_countrylookup(input_str: str) -> str:
     """
     Look up a country code based on a country name or alias.
-    If not found in the lookup dictionary, ask an OpenAI LLM.
+    If not found in the lookup dictionary, ask an LLM (Claude by default) as a last resort.
     
     Args:
         input_str: The country name or alias to look up
@@ -295,134 +313,147 @@ def f_countrylookup(input_str: str) -> str:
     normalized_input = normalize_string(input_str)
     strcountrycode = country_lookup_dict.get(normalized_input, "")
     
-    # If not found in the dictionary, ask the LLM
+    # Last resort: the dictionary has no answer, so ask the LLM once for this place
     if not strcountrycode and input_str.strip() and intaskllm:
         strcountrycode = ask_llm_for_country_code(input_str)
-        
-        # If the LLM found a valid country code, add it to our lookup dictionary for future use
+
+        # A valid answer becomes an alias: the next person born there never reaches the model.
+        # The log line is the only provenance record (T_WC_COUNTRY.COUNTRY_ALIASES has no
+        # source column): grep "LLM alias" in the run logs to list what a model wrote.
         if strcountrycode:
+            global lngcountryllmaliasesadded
             add_country_alias(strcountrycode, input_str)
+            lngcountryllmaliasesadded += 1
+            print(f"LLM alias ({_country_llm_model_label()}): '{input_str}' -> {strcountrycode}", flush=True)
     
     if intverbose:
         print(input_str,'->',strcountrycode)
     return strcountrycode
 
 
-# Global variables for rate limiting
-from collections import deque
+STRCOUNTRYLLMPROMPT = """You are an expert at political geography.
+I will provide geographical information that may contain a city, a province, a state or a country.
+If this geographical information matches an ISO 3166-1 alpha-2 country code, you will return only the matching 2-digits country code and nothing else.
+If this geographical information matches a country that do not exist anymore and is now split in several countries, like USSR or Czechoslovakia, return NONE.
+If this geographical information matches a country that do not exist anymore and is now part of a country, return that country alpha-2 code.
+If this geographical information matches something bigger like a group of countries, like Europa ou EU or a continent, return NONE.
+If you are not sure, return NONE.
+Input: {input_str}"""
+STRCOUNTRYLLMSYSTEM = "You are a country code identifier. Respond only with the ISO 3166-1 alpha-2 country code, or NONE, no explanations."
 
-# Rate limiting configuration
-_api_call_timestamps = deque(maxlen=50)  # Store timestamps of recent API calls
-_max_calls_per_minute = 40  # Adjust based on your OpenAI tier
-_backoff_time = 5  # Initial backoff time in seconds
-_max_backoff_time = 60  # Maximum backoff time in seconds
-_llm_cache = {}  # Simple cache to avoid repeated identical queries
+_country_llm_client = None
+
+
+def _country_llm_model_label() -> str:
+    return strcountryllmanthropicmodel if strcountryllmprovider == "anthropic" else STRCOUNTRYLLMMODEL
+
+
+def _country_llm_disable(strreason: str) -> None:
+    """Switch the fallback off for the rest of the run, with one warning instead of one per place."""
+    global intaskllm
+    intaskllm = False
+    print(f"Warning: country-of-birth LLM fallback switched off for this run: {strreason}", flush=True)
+
+
+def _ask_anthropic(input_str: str) -> Optional[str]:
+    """Raw answer from Claude, or None when the call failed. Credentials: ANTHROPIC_API_KEY."""
+    global _country_llm_client
+    import anthropic
+    if _country_llm_client is None:
+        if not os.getenv("ANTHROPIC_API_KEY"):
+            _country_llm_disable("ANTHROPIC_API_KEY is not in the env file")
+            return None
+        # The SDK retries rate limits and server errors itself (max_retries).
+        _country_llm_client = anthropic.Anthropic(max_retries=4)
+    try:
+        response = _country_llm_client.messages.create(
+            model=strcountryllmanthropicmodel,
+            # Thinking stays on (it cannot be disabled on Opus 5.5); low effort is enough for a
+            # closed lookup, and the room above the 2-letter answer is for the thinking.
+            max_tokens=2048,
+            output_config={"effort": "low"},
+            system=STRCOUNTRYLLMSYSTEM,
+            messages=[{"role": "user", "content": STRCOUNTRYLLMPROMPT.format(input_str=input_str)}],
+        )
+    except anthropic.AuthenticationError:
+        _country_llm_disable("the Anthropic API key was refused")
+        return None
+    except anthropic.APIStatusError as e:
+        # 400 "credit balance is too low" lands here: stop asking rather than fail every place.
+        if "credit" in str(e.message).lower():
+            _country_llm_disable("no Anthropic API credit left")
+        else:
+            print(f"Error in LLM country code lookup: {e.status_code} {e.message}")
+        return None
+    except anthropic.APIConnectionError as e:
+        print(f"Error in LLM country code lookup (connection): {e}")
+        return None
+    if response.stop_reason == "refusal":
+        return ""
+    return "".join(b.text for b in response.content if b.type == "text")
+
+
+def _ask_openai(input_str: str) -> Optional[str]:
+    """Raw answer from the former OpenAI path, or None when the call failed. OPENAI_API_KEY."""
+    global _country_llm_client
+    import openai
+    if _country_llm_client is None:
+        if not os.getenv("OPENAI_API_KEY"):
+            _country_llm_disable("OPENAI_API_KEY is not in the env file")
+            return None
+        _country_llm_client = openai.OpenAI(max_retries=4)
+    try:
+        response = _country_llm_client.chat.completions.create(
+            model=STRCOUNTRYLLMMODEL,
+            # GPT-6 models refuse an explicit temperature; low effort is enough for a closed lookup.
+            reasoning_effort="low",
+            messages=[
+                {"role": "system", "content": STRCOUNTRYLLMSYSTEM},
+                {"role": "user", "content": STRCOUNTRYLLMPROMPT.format(input_str=input_str)},
+            ],
+        )
+    except Exception as e:
+        print(f"Error in LLM country code lookup: {str(e)}")
+        return None
+    return response.choices[0].message.content or ""
+
+
+_llm_cache: Dict[str, str] = {}  # per-run memo: a place is asked once per run, answered or not
+
 
 def ask_llm_for_country_code(input_str: str) -> str:
     """
-    Ask an OpenAI LLM to identify a country code from the input string.
-    Includes rate limiting protection to avoid 429 errors.
-    
-    Args:
-        input_str: The string containing geographical information
-        
-    Returns:
-        The ISO 3166-1 alpha-2 country code if identified, or an empty string if not
+    Ask an LLM for the ISO 3166-1 alpha-2 code of a place the alias dictionary does not know.
+
+    Returns the code, or an empty string when the model does not know, the answer is not a
+    country (reserved codes such as EU are rejected), the call failed, or the per-run call cap
+    is reached.
     """
-    import os
-    from dotenv import load_dotenv
-    import openai
-    import re
-    
-    # Check cache first to avoid unnecessary API calls
+    global lngcountryllmcalls
     normalized_input = normalize_string(input_str)
     if normalized_input in _llm_cache:
         return _llm_cache[normalized_input]
-    
-    # Load environment variables (OPENAI_API_KEY)
-    load_dotenv()
-    
-    # Check if API key is available
-    api_key = os.getenv("OPENAI_API_KEY")
-    if not api_key:
-        print("Warning: OPENAI_API_KEY not found in environment variables")
+    if lngcountryllmcalls >= lngcountryllmmaxcalls:
+        if lngcountryllmcalls == lngcountryllmmaxcalls:
+            print(f"Country-of-birth LLM fallback: cap of {lngcountryllmmaxcalls} calls reached for this run", flush=True)
+            lngcountryllmcalls += 1  # print the notice once
         return ""
-    
-    # Apply rate limiting
-    current_time = time.time()
-    
-    # Clean up old timestamps (older than 60 seconds)
-    while _api_call_timestamps and current_time - _api_call_timestamps[0] > 60:
-        _api_call_timestamps.popleft()
-    
-    # Check if we're exceeding rate limits
-    if len(_api_call_timestamps) >= _max_calls_per_minute:
-        # Calculate time to wait before next request
-        wait_time = 60 - (current_time - _api_call_timestamps[0])
-        if wait_time > 0:
-            print(f"Rate limit approaching. Waiting {wait_time:.2f} seconds before next API call...")
-            time.sleep(wait_time)
-    
-    # Attempt API call with exponential backoff for rate limit errors
-    backoff = _backoff_time
-    max_retries = 3
-    
-    for attempt in range(max_retries):
-        try:
-            # Set up the OpenAI client
-            client = openai.OpenAI(api_key=api_key)
-            
-            # Create the prompt for the LLM
-            prompt = f"""You are an expert at political geography.
-I will provide geographical information that may contain a city, a province, a state or a country.
-If this geographical information matches an ISO 3166-1 alpha-2 country code, you will return only the matching 2-digits country code and nothing else.
-If this geographical information matches a country that do not exist anymore and is now split in several countries, like USSR or Czechoslovakia, return nothing.
-If this geographical information matches a country that do not exist anymore and is now part of a country, return that country alpha-2 code.
-If this geographical information matches something bigger like a group of countries, like Europa ou EU or a continent, return nothing.
-If you are not sure, return nothing.
-Input: {input_str}"""
-            
-            # Make a direct call to OpenAI API
-            response = client.chat.completions.create(
-                model=STRCOUNTRYLLMMODEL,
-                # GPT-6 models refuse an explicit temperature; low effort is enough for a closed lookup.
-                reasoning_effort="low",
-                messages=[
-                    {"role": "system", "content": "You are a country code identifier. Respond only with the ISO 3166-1 alpha-2 country code, no explanations."},
-                    {"role": "user", "content": prompt}
-                ]
-            )
-            
-            # Record this successful API call for rate limiting
-            _api_call_timestamps.append(time.time())
-            
-            # Extract the country code from the response
-            country_code = response.choices[0].message.content.strip()
-            
-            # Validate that the response is a valid 2-letter country code (ISO 3166-1 alpha-2)
-            if re.match(r'^[A-Z]{2}$', country_code) and country_code not in SETNONCOUNTRYCODES:
-                # Cache the result for future use
-                _llm_cache[normalized_input] = country_code
-                return country_code
-            else:
-                # Cache empty result
-                _llm_cache[normalized_input] = ""
-                return ""
-                
-        except openai.RateLimitError as e:
-            if attempt < max_retries - 1:  # Don't sleep on the last attempt
-                print(f"Rate limit exceeded. Backing off for {backoff} seconds...")
-                time.sleep(backoff)
-                backoff = min(backoff * 2, _max_backoff_time)  # Exponential backoff
-            else:
-                print(f"Rate limit error after {max_retries} attempts: {str(e)}")
-                return ""
-                
-        except Exception as e:
-            print(f"Error in LLM country code lookup: {str(e)}")
-            return ""
-    
-    # If we get here, all retries failed
+
+    lngcountryllmcalls += 1
+    if strcountryllmprovider == "anthropic":
+        stranswer = _ask_anthropic(input_str)
+    else:
+        stranswer = _ask_openai(input_str)
+    if stranswer is None:
+        # A failed call is not a verdict on the place: leave it out of the memo so a later
+        # place does not inherit the failure, and let the next run ask again.
+        return ""
+
+    country_code = stranswer.strip()
+    if re.match(r'^[A-Z]{2}$', country_code) and country_code not in SETNONCOUNTRYCODES:
+        _llm_cache[normalized_input] = country_code
+        return country_code
+    _llm_cache[normalized_input] = ""
     return ""
 
 historic_lookup_dict: Dict[str, str] = {}
@@ -791,6 +822,8 @@ try:
                         cp.f_setservervariable("strtmdbpersonpreprocesscountryofbirthparsedcount",str(lngexamined),"Count of PLACE_OF_BIRTH row parsed",0)
                         cp.f_setservervariable("strtmdbpersonpreprocesscountryofbirthupdatedcount",str(lngupdated),"Count of PLACE_OF_BIRTH row actually updated",0)
                         cp.f_setservervariable("strtmdbpersonpreprocesscountryofbirthfailedcount",str(lngfailed),"Count of PLACE_OF_BIRTH row failed",0)
+                        cp.f_setservervariable("strtmdbpersonpreprocesscountryllmcalls",str(min(lngcountryllmcalls,lngcountryllmmaxcalls)),"Count of LLM calls of the country-of-birth fallback in the last run (" + _country_llm_model_label() + ", cap " + str(lngcountryllmmaxcalls) + ")",0)
+                        cp.f_setservervariable("strtmdbpersonpreprocesscountryllmaliasesadded",str(lngcountryllmaliasesadded),"Count of T_WC_COUNTRY aliases written from an LLM answer in the last run",0)
                         # Written here and nowhere else: reaching this line means the whole
                         # window was read. An exception below leaves the watermark where it
                         # was, so the next run repeats the work instead of stepping over it.

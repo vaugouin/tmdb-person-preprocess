@@ -9,6 +9,7 @@ schedule
 pytz
 thefuzz
 psutil
+anthropic
 openai>=1.0.0
 python-dotenv
 regex
