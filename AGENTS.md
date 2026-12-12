@@ -41,7 +41,7 @@ Alias convergence rests on two rules (reasoning: README § Alias matching happen
 
 ## The passes read incrementally: bump lngderivationversion when logic changes
 
-Each pass reads only persons whose `TIM_UPDATED` moved past its watermark (README § Incremental reading), so it is blind to **your own change to the derivation logic**. If you touch `clean_place_of_birth`, `f_countrylookup`, `guess_language_family`, `f_aliaskey` or `build_person_names`, bump `lngderivationversion` to force one full pass. Forgetting is only caught a week later by `lngfullpassmaxagedays`.
+Each pass reads only persons whose `TIM_UPDATED` moved past its watermark (README § Incremental reading), so it is blind to **your own change to the derivation logic**. If you touch `clean_place_of_birth`, `f_countrylookup`, `guess_language_family`, `f_aliaskey` or `build_person_names`, bump `lngderivationversion` to force one full pass. Forgetting is only caught a week later by `lngfullpassmaxagedays`. Exception: a change that only stops sending some places to the model (the short-fragment guard of 1.0.14) changes no stored value, and a forced full pass would only spend calls asking again the places the model could not place.
 
 ## Defunct countries are reference data shared with selenium-tmdb
 
@@ -65,7 +65,7 @@ See README § Running with Docker and the `Dockerfile`. Pass credentials at runt
 ---
 
 **Last Updated**: 2026-12-12
-**Current Version**: 1.0.13
+**Current Version**: 1.0.14
 
 ## Backlog (Nestor second-brain)
 

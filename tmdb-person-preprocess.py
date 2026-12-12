@@ -57,6 +57,7 @@ strcountryllmanthropicmodel: str = os.getenv("PREPROCESS_COUNTRY_LLM_MODEL", "cl
 lngcountryllmmaxcalls: int = int(os.getenv("PREPROCESS_COUNTRY_LLM_MAX_CALLS", "2000"))
 lngcountryllmcalls: int = 0
 lngcountryllmaliasesadded: int = 0
+lngcountryllmshortskipped: int = 0  # distinct one- or two-letter fragments not sent to the model
 # Per-row tracing. Left off in production: the loops below run over millions of
 # persons and, under Docker's json-file log driver, one print per row is a
 # blocking write that dominates the runtime and fills the disk with logs.
@@ -91,6 +92,9 @@ lngakapersonchunksize: int = 1000   # ALSO_KNOWN_AS: ALSO_KNOWN_AS is a mediumte
 # 2 (2026-11-14): COUNTRY_OF_BIRTH_HISTORIC, the defunct country the place names.
 # 3 (2026-12-11): the LLM fallback of f_countrylookup is back on; one full pass sends every
 # place the dictionary misses to it (within PREPROCESS_COUNTRY_LLM_MAX_CALLS).
+# Not bumped for the short-fragment guard of f_countrylookup (1.0.14): it changes no stored
+# value, since a fragment already asked keeps its alias or stays empty, and a forced full pass
+# would only spend calls asking again the places the model could not place.
 lngderivationversion: int = 3
 
 # A full pass is forced when the last one is this old. It is the safety net for
@@ -296,6 +300,12 @@ def add_country_alias(country_code: str, alias: str) -> None:
         # Still keep the alias in memory even if database update fails
         # This ensures the current run can still use the alias
 
+def f_isshortlatinfragment(strinput: str) -> bool:
+    """Tell whether a cleaned place is one or two Latin letters once dots and spaces are gone
+    ("co", "n.y", "d.c"), the kind of abbreviation f_countrylookup does not send to the model."""
+    return re.fullmatch(r'[a-z]{1,2}', re.sub(r'[\s.]', '', strinput.lower())) is not None
+
+
 def f_countrylookup(input_str: str) -> str:
     """
     Look up a country code based on a country name or alias.
@@ -312,7 +322,24 @@ def f_countrylookup(input_str: str) -> str:
     
     normalized_input = normalize_string(input_str)
     strcountrycode = country_lookup_dict.get(normalized_input, "")
-    
+
+    # A bare one- or two-letter Latin fragment never reaches the model. clean_place_of_birth
+    # keeps only the text after the last comma, so "Ridgway, CO" (Colorado) arrives here as
+    # "co" and "Ogoja, Cross Rivers State, Ni" (Nigeria) as "ni". Without the rest of the line
+    # the model read them as the ISO codes of Colombia and Nicaragua (full pass of 2026-12-11),
+    # and the alias it wrote sent every later "co" or "ni" there too. Such a fragment is an
+    # abbreviation (US state, province, ISO code) that only the full place can settle; it stays
+    # unresolved unless a person adds it to T_WC_COUNTRY.COUNTRY_ALIASES. The same pass got five
+    # of its seven two-letter answers right (tx, hi, ia, br, wv): those aliases stay, but the next
+    # such fragment is not asked. Latin letters only, since Chinese and Japanese place names are
+    # often two characters long ("巴黎" is Paris) and the model placed those well.
+    if not strcountrycode and f_isshortlatinfragment(normalized_input):
+        global lngcountryllmshortskipped
+        lngcountryllmshortskipped += 1
+        if intverbose:
+            print(input_str,'->','(short fragment, not asked)')
+        return ""
+
     # Last resort: the dictionary has no answer, so ask the LLM once for this place
     if not strcountrycode and input_str.strip() and intaskllm:
         strcountrycode = ask_llm_for_country_code(input_str)
@@ -830,7 +857,7 @@ try:
                         # incremental run overwrote it. Calls minus aliases is the number of
                         # places the model could not place; they are asked again at the next
                         # run that meets them, since only a valid answer is stored.
-                        print(f"COUNTRY_OF_BIRTH LLM fallback ({_country_llm_model_label()}): {min(lngcountryllmcalls,lngcountryllmmaxcalls)} calls, {lngcountryllmaliasesadded} aliases written, cap {lngcountryllmmaxcalls}", flush=True)
+                        print(f"COUNTRY_OF_BIRTH LLM fallback ({_country_llm_model_label()}): {min(lngcountryllmcalls,lngcountryllmmaxcalls)} calls, {lngcountryllmaliasesadded} aliases written, cap {lngcountryllmmaxcalls}, {lngcountryllmshortskipped} short fragments not asked", flush=True)
                         # Written here and nowhere else: reaching this line means the whole
                         # window was read. An exception below leaves the watermark where it
                         # was, so the next run repeats the work instead of stepping over it.
