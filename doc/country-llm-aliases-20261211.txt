@@ -1,0 +1,611 @@
+LLM alias (claude-opus-5-5): 'russia present poland' -> PL
+LLM alias (claude-opus-5-5): 'sudetenland' -> CZ
+LLM alias (claude-opus-5-5): 'protectorat français de tunisie' -> TN
+LLM alias (claude-opus-5-5): 'los angeles' -> US
+LLM alias (claude-opus-5-5): 'asia minor' -> TR
+LLM alias (claude-opus-5-5): 'qing empire' -> CN
+LLM alias (claude-opus-5-5): 'франція' -> FR
+LLM alias (claude-opus-5-5): 'tx' -> US
+LLM alias (claude-opus-5-5): 'georgische ssr' -> GE
+LLM alias (claude-opus-5-5): 'skotschau' -> PL
+LLM alias (claude-opus-5-5): 'island' -> IS
+LLM alias (claude-opus-5-5): 'french morocco' -> MA
+LLM alias (claude-opus-5-5): 'golzow mittelmark' -> DE
+LLM alias (claude-opus-5-5): 'oer-erkenschwick' -> DE
+LLM alias (claude-opus-5-5): 'oberschlesien' -> PL
+LLM alias (claude-opus-5-5): 'kuckerneese' -> RU
+LLM alias (claude-opus-5-5): 'sahagún león españa' -> ES
+LLM alias (claude-opus-5-5): 'german democratic germany' -> DE
+LLM alias (claude-opus-5-5): 'siebenbürgen' -> RO
+LLM alias (claude-opus-5-5): 'brunswick' -> DE
+LLM alias (claude-opus-5-5): 'zschornewitz' -> DE
+LLM alias (claude-opus-5-5): 'oberstein/nahe' -> DE
+LLM alias (claude-opus-5-5): 'koishikawa-ku' -> JP
+LLM alias (claude-opus-5-5): 'jinja' -> UG
+LLM alias (claude-opus-5-5): 'drohobych' -> UA
+LLM alias (claude-opus-5-5): 'pisino' -> HR
+LLM alias (claude-opus-5-5): 'preßburg' -> SK
+LLM alias (claude-opus-5-5): 'elfenbeinküste' -> CI
+LLM alias (claude-opus-5-5): 'województwo bracławskie' -> UA
+LLM alias (claude-opus-5-5): 'chong-tash' -> KG
+LLM alias (claude-opus-5-5): 'zenta' -> RS
+LLM alias (claude-opus-5-5): 'america' -> US
+LLM alias (claude-opus-5-5): 'papua nya guinea' -> PG
+LLM alias (claude-opus-5-5): 'kingdom of mysore' -> IN
+LLM alias (claude-opus-5-5): 'ukrainische ssr' -> UA
+LLM alias (claude-opus-5-5): 'schweden' -> SE
+LLM alias (claude-opus-5-5): 'tyne and wear' -> GB
+LLM alias (claude-opus-5-5): 'jackson hole' -> US
+LLM alias (claude-opus-5-5): 'hertfordshire' -> GB
+LLM alias (claude-opus-5-5): 'усср' -> UA
+LLM alias (claude-opus-5-5): 'saint-barthélémy' -> BL
+LLM alias (claude-opus-5-5): 'японія' -> JP
+LLM alias (claude-opus-5-5): 'occupied manchuria' -> CN
+LLM alias (claude-opus-5-5): 'pennsylvanie' -> US
+LLM alias (claude-opus-5-5): 'crown colony of malta' -> MT
+LLM alias (claude-opus-5-5): 'cidade do méxico' -> MX
+LLM alias (claude-opus-5-5): 'commonwealth of the philippines' -> PH
+LLM alias (claude-opus-5-5): 'northern rhodesia' -> ZM
+LLM alias (claude-opus-5-5): 'schloss nitau bei riga' -> LV
+LLM alias (claude-opus-5-5): 'kharkovsksya guberniya' -> UA
+LLM alias (claude-opus-5-5): 'southern california' -> US
+LLM alias (claude-opus-5-5): 'ussr republic of georgia' -> GE
+LLM alias (claude-opus-5-5): 'индия' -> IN
+LLM alias (claude-opus-5-5): 'nigera' -> NG
+LLM alias (claude-opus-5-5): 'lääne-viru county' -> EE
+LLM alias (claude-opus-5-5): 'ida-viru county' -> EE
+LLM alias (claude-opus-5-5): 'auf juist' -> DE
+LLM alias (claude-opus-5-5): 'vargas' -> VE
+LLM alias (claude-opus-5-5): 'russian' -> RU
+LLM alias (claude-opus-5-5): 'japão' -> JP
+LLM alias (claude-opus-5-5): 'madras province' -> IN
+LLM alias (claude-opus-5-5): 'kutaisskaya guberniya' -> GE
+LLM alias (claude-opus-5-5): 'saint-étienne-de-baïgorry; pyrénées-atlantiques; france' -> FR
+LLM alias (claude-opus-5-5): 'poltavskaya guberniya' -> UA
+LLM alias (claude-opus-5-5): 'ming dynasty' -> CN
+LLM alias (claude-opus-5-5): 'in andhra pradesh' -> IN
+LLM alias (claude-opus-5-5): 'san pedro mixtepic mexico' -> MX
+LLM alias (claude-opus-5-5): 'behynce beje' -> SK
+LLM alias (claude-opus-5-5): 'urals' -> RU
+LLM alias (claude-opus-5-5): 'central provinces' -> IN
+LLM alias (claude-opus-5-5): 'kingdom of travancore' -> IN
+LLM alias (claude-opus-5-5): 'tokugawa shōgunate' -> JP
+LLM alias (claude-opus-5-5): 'itally' -> IT
+LLM alias (claude-opus-5-5): 'maglaj' -> BA
+LLM alias (claude-opus-5-5): 'baracaldo vizcaya' -> ES
+LLM alias (claude-opus-5-5): 'kurdistan region' -> IQ
+LLM alias (claude-opus-5-5): 'madurai' -> IN
+LLM alias (claude-opus-5-5): 'hi' -> US
+LLM alias (claude-opus-5-5): 'wv' -> US
+LLM alias (claude-opus-5-5): 'helsted' -> DK
+LLM alias (claude-opus-5-5): '佐賀県' -> JP
+LLM alias (claude-opus-5-5): 'anantapuram' -> IN
+LLM alias (claude-opus-5-5): 'eastern rumelia' -> BG
+LLM alias (claude-opus-5-5): 'nola' -> US
+LLM alias (claude-opus-5-5): 'kuban' -> RU
+LLM alias (claude-opus-5-5): '锡林郭勒' -> CN
+LLM alias (claude-opus-5-5): 'ростовская обл. ссср' -> RU
+LLM alias (claude-opus-5-5): 'capua' -> IT
+LLM alias (claude-opus-5-5): '中华人民共和国河北省' -> CN
+LLM alias (claude-opus-5-5): 'florida u.s.a' -> US
+LLM alias (claude-opus-5-5): 'san francisco bay area' -> US
+LLM alias (claude-opus-5-5): 'albergaria-a-velha' -> PT
+LLM alias (claude-opus-5-5): 'kazakh soviet socialist republic' -> KZ
+LLM alias (claude-opus-5-5): 'rajhrad' -> CZ
+LLM alias (claude-opus-5-5): 'іспанія' -> ES
+LLM alias (claude-opus-5-5): 'pampanga' -> PH
+LLM alias (claude-opus-5-5): '加拿大' -> CA
+LLM alias (claude-opus-5-5): 'albany creek' -> AU
+LLM alias (claude-opus-5-5): 'marokko' -> MA
+LLM alias (claude-opus-5-5): 'permskaya oblast' -> RU
+LLM alias (claude-opus-5-5): 'wiltshire' -> GB
+LLM alias (claude-opus-5-5): 'republic of artsakh' -> AZ
+LLM alias (claude-opus-5-5): '新泻县' -> JP
+LLM alias (claude-opus-5-5): 'teicha' -> DE
+LLM alias (claude-opus-5-5): 'kanwal' -> AU
+LLM alias (claude-opus-5-5): '南韓' -> KR
+LLM alias (claude-opus-5-5): 'gauteng south africa' -> ZA
+LLM alias (claude-opus-5-5): 'colombo' -> LK
+LLM alias (claude-opus-5-5): 'gnoien' -> DE
+LLM alias (claude-opus-5-5): 'ita' -> IT
+LLM alias (claude-opus-5-5): 'minas ger' -> BR
+LLM alias (claude-opus-5-5): 'rufford' -> GB
+LLM alias (claude-opus-5-5): 'helmsdorf' -> DE
+LLM alias (claude-opus-5-5): 'north macedonia ottoman empire' -> MK
+LLM alias (claude-opus-5-5): 'landkreis hirschberg im riesengebirge' -> PL
+LLM alias (claude-opus-5-5): 'deutsch-rasselwitz' -> PL
+LLM alias (claude-opus-5-5): 'groß friedrich bei kriescht' -> PL
+LLM alias (claude-opus-5-5): 'reichsgau sudetenland' -> CZ
+LLM alias (claude-opus-5-5): 'khar'kovskaya guberniya' -> UA
+LLM alias (claude-opus-5-5): 'thanjavur district' -> IN
+LLM alias (claude-opus-5-5): '巴黎' -> FR
+LLM alias (claude-opus-5-5): 'ia' -> US
+LLM alias (claude-opus-5-5): 'valència' -> ES
+LLM alias (claude-opus-5-5): 'hauts-de-france' -> FR
+LLM alias (claude-opus-5-5): 'lubná u rakovníka' -> CZ
+LLM alias (claude-opus-5-5): 'saint‑amant‑tallende; puy‑de‑dôme; france' -> FR
+LLM alias (claude-opus-5-5): 'tangier international zone' -> MA
+LLM alias (claude-opus-5-5): 'gyula' -> HU
+LLM alias (claude-opus-5-5): 'massachussetts' -> US
+LLM alias (claude-opus-5-5): 'montanera' -> IT
+LLM alias (claude-opus-5-5): '京都市' -> JP
+LLM alias (claude-opus-5-5): 'lugo' -> ES
+LLM alias (claude-opus-5-5): 'deutsch-südwestafrika heute namibia' -> NA
+LLM alias (claude-opus-5-5): '中國陝西臨汾' -> CN
+LLM alias (claude-opus-5-5): 'debř nad jizerou' -> CZ
+LLM alias (claude-opus-5-5): 'qing dynasty' -> CN
+LLM alias (claude-opus-5-5): 'castelo branco' -> PT
+LLM alias (claude-opus-5-5): 'turgaiskaya guberniya' -> KZ
+LLM alias (claude-opus-5-5): 'łabiszyn' -> PL
+LLM alias (claude-opus-5-5): 'ukrainian people's republic' -> UA
+LLM alias (claude-opus-5-5): '島根県' -> JP
+LLM alias (claude-opus-5-5): 'kasachischen sozialistischen sowjetrepublik' -> KZ
+LLM alias (claude-opus-5-5): 'dambořice' -> CZ
+LLM alias (claude-opus-5-5): 'tennesse' -> US
+LLM alias (claude-opus-5-5): 'schleswig' -> DE
+LLM alias (claude-opus-5-5): 'belzig' -> DE
+LLM alias (claude-opus-5-5): 'κομοτηνή' -> GR
+LLM alias (claude-opus-5-5): '德国' -> DE
+LLM alias (claude-opus-5-5): 'äthiopien' -> ET
+LLM alias (claude-opus-5-5): '山形県' -> JP
+LLM alias (claude-opus-5-5): 'ancient greece' -> GR
+LLM alias (claude-opus-5-5): 'kiscigánd' -> HU
+LLM alias (claude-opus-5-5): 'gdh. vaadhoo' -> MV
+LLM alias (claude-opus-5-5): 'central jawa' -> ID
+LLM alias (claude-opus-5-5): 'урср нині донецька область україни' -> UA
+LLM alias (claude-opus-5-5): '日本东京都' -> JP
+LLM alias (claude-opus-5-5): 'ivanovskaya oblast' -> RU
+LLM alias (claude-opus-5-5): 'rajhrad u brna' -> CZ
+LLM alias (claude-opus-5-5): 'pajuacaran michocan mexico' -> MX
+LLM alias (claude-opus-5-5): '静岡県' -> JP
+LLM alias (claude-opus-5-5): '青森県三沢市' -> JP
+LLM alias (claude-opus-5-5): '加拿大温哥华' -> CA
+LLM alias (claude-opus-5-5): 'німеччина' -> DE
+LLM alias (claude-opus-5-5): 'drnovice u vyškova' -> CZ
+LLM alias (claude-opus-5-5): 'asahan' -> ID
+LLM alias (claude-opus-5-5): '长野县' -> JP
+LLM alias (claude-opus-5-5): 'fran' -> FR
+LLM alias (claude-opus-5-5): 'ussr udmurtia' -> RU
+LLM alias (claude-opus-5-5): 'aurillac' -> FR
+LLM alias (claude-opus-5-5): 'leicestershire' -> GB
+LLM alias (claude-opus-5-5): 'zambrów' -> PL
+LLM alias (claude-opus-5-5): 'elisabethpol governorate' -> AZ
+LLM alias (claude-opus-5-5): 'sumatra' -> ID
+LLM alias (claude-opus-5-5): 'rybnaya sloboda laishevskogo uyezda kazanskoy gubernii' -> RU
+LLM alias (claude-opus-5-5): 'musiri' -> IN
+LLM alias (claude-opus-5-5): 'zella-mehlis' -> DE
+LLM alias (claude-opus-5-5): 'costa d'avorio' -> CI
+LLM alias (claude-opus-5-5): 'margraten' -> NL
+LLM alias (claude-opus-5-5): '埼玉县' -> JP
+LLM alias (claude-opus-5-5): 'טירת הכרמל' -> IL
+LLM alias (claude-opus-5-5): 'srebrenica' -> BA
+LLM alias (claude-opus-5-5): 'département de constantine algérie' -> DZ
+LLM alias (claude-opus-5-5): 'miranda de ebro' -> ES
+LLM alias (claude-opus-5-5): 'santiago de chile' -> CL
+LLM alias (claude-opus-5-5): 'narsingdi' -> BD
+LLM alias (claude-opus-5-5): 'artvin arhavi' -> TR
+LLM alias (claude-opus-5-5): '益田市' -> JP
+LLM alias (claude-opus-5-5): 'henrique de carvalho' -> AO
+LLM alias (claude-opus-5-5): 'englane' -> GB
+LLM alias (claude-opus-5-5): 'estland' -> EE
+LLM alias (claude-opus-5-5): 'luras' -> IT
+LLM alias (claude-opus-5-5): 'việt nam cộng hòa' -> VN
+LLM alias (claude-opus-5-5): '和歌山県' -> JP
+LLM alias (claude-opus-5-5): 'iranian azerbaijan' -> IR
+LLM alias (claude-opus-5-5): 'socialist soviet republic of azerbaijan' -> AZ
+LLM alias (claude-opus-5-5): 'persian empire' -> IR
+LLM alias (claude-opus-5-5): 'kakkanad' -> IN
+LLM alias (claude-opus-5-5): 'elisavetpolskaya guberniya' -> AZ
+LLM alias (claude-opus-5-5): 'azerbaijani ssr' -> AZ
+LLM alias (claude-opus-5-5): 'gomelskaya guberniya' -> BY
+LLM alias (claude-opus-5-5): 'a coruña' -> ES
+LLM alias (claude-opus-5-5): '大分県' -> JP
+LLM alias (claude-opus-5-5): 'ссср рсфср' -> RU
+LLM alias (claude-opus-5-5): 'malé' -> MV
+LLM alias (claude-opus-5-5): 'eniseyskaya guberniya' -> RU
+LLM alias (claude-opus-5-5): 'beirut' -> LB
+LLM alias (claude-opus-5-5): '城南市' -> KR
+LLM alias (claude-opus-5-5): 'biswanath chariali' -> IN
+LLM alias (claude-opus-5-5): 'northwest indiana' -> US
+LLM alias (claude-opus-5-5): 'volhynia' -> UA
+LLM alias (claude-opus-5-5): 'azagra navarra españa' -> ES
+LLM alias (claude-opus-5-5): 'monte do carmo' -> BR
+LLM alias (claude-opus-5-5): 'barłogi' -> PL
+LLM alias (claude-opus-5-5): 'ennepetal' -> DE
+LLM alias (claude-opus-5-5): '경상남도 통영군' -> KR
+LLM alias (claude-opus-5-5): 'isle of arran' -> GB
+LLM alias (claude-opus-5-5): 'democratic republic of georgia' -> GE
+LLM alias (claude-opus-5-5): 'imereti governorate' -> GE
+LLM alias (claude-opus-5-5): 'kadirli' -> TR
+LLM alias (claude-opus-5-5): 'westchester county' -> US
+LLM alias (claude-opus-5-5): 'belarusian people's republic' -> BY
+LLM alias (claude-opus-5-5): 'french india' -> IN
+LLM alias (claude-opus-5-5): 'herzegovina' -> BA
+LLM alias (claude-opus-5-5): 'bastia umbra' -> IT
+LLM alias (claude-opus-5-5): 'elizavetgrad' -> UA
+LLM alias (claude-opus-5-5): 'groet' -> NL
+LLM alias (claude-opus-5-5): 'shimla' -> IN
+LLM alias (claude-opus-5-5): 'swed' -> SE
+LLM alias (claude-opus-5-5): 'могилів-подільський' -> UA
+LLM alias (claude-opus-5-5): 'greec' -> GR
+LLM alias (claude-opus-5-5): 'detroit' -> US
+LLM alias (claude-opus-5-5): '日本·福冈县·北九州市' -> JP
+LLM alias (claude-opus-5-5): 'д. пашня каргасокского района томской области ссср' -> RU
+LLM alias (claude-opus-5-5): 'κοζάνης' -> GR
+LLM alias (claude-opus-5-5): 'serêkaniyê' -> SY
+LLM alias (claude-opus-5-5): 'castelló' -> ES
+LLM alias (claude-opus-5-5): '栃木県' -> JP
+LLM alias (claude-opus-5-5): 'itororó' -> BR
+LLM alias (claude-opus-5-5): 'rybinsk' -> RU
+LLM alias (claude-opus-5-5): 'ceded and conquered provinces' -> IN
+LLM alias (claude-opus-5-5): 'north rhine-westphalia' -> DE
+LLM alias (claude-opus-5-5): 'ferdos' -> IR
+LLM alias (claude-opus-5-5): 'augsburg' -> DE
+LLM alias (claude-opus-5-5): 'solund' -> NO
+LLM alias (claude-opus-5-5): 'bình thuận' -> VN
+LLM alias (claude-opus-5-5): 'nagorno-karabakh' -> AZ
+LLM alias (claude-opus-5-5): 'волинська губернія україна' -> UA
+LLM alias (claude-opus-5-5): '東京都町田市' -> JP
+LLM alias (claude-opus-5-5): 'brooklyn' -> US
+LLM alias (claude-opus-5-5): 'ivano-frankivsk region' -> UA
+LLM alias (claude-opus-5-5): 'a town bordering the hauts-de-seine department' -> FR
+LLM alias (claude-opus-5-5): '群馬県' -> JP
+LLM alias (claude-opus-5-5): 'nordrhein-westfalen' -> DE
+LLM alias (claude-opus-5-5): 'syrien' -> SY
+LLM alias (claude-opus-5-5): 'north sumatera' -> ID
+LLM alias (claude-opus-5-5): 'туреччина' -> TR
+LLM alias (claude-opus-5-5): '中国湖北省潜江市' -> CN
+LLM alias (claude-opus-5-5): 'рсфср' -> RU
+LLM alias (claude-opus-5-5): 'chinas' -> CN
+LLM alias (claude-opus-5-5): 'luhansk people's republic' -> UA
+LLM alias (claude-opus-5-5): 'кіровоградська область' -> UA
+LLM alias (claude-opus-5-5): 'taufkirchen bayern' -> DE
+LLM alias (claude-opus-5-5): 'baden-württemberg' -> DE
+LLM alias (claude-opus-5-5): 'loiret' -> FR
+LLM alias (claude-opus-5-5): 'gävleborgs län' -> SE
+LLM alias (claude-opus-5-5): 'holmsunds församling' -> SE
+LLM alias (claude-opus-5-5): 'alicante' -> ES
+LLM alias (claude-opus-5-5): 'kingdom of the netherlands' -> NL
+LLM alias (claude-opus-5-5): 'huesca' -> ES
+LLM alias (claude-opus-5-5): 'nsw' -> AU
+LLM alias (claude-opus-5-5): 'manchukuo' -> CN
+LLM alias (claude-opus-5-5): 'sumy' -> UA
+LLM alias (claude-opus-5-5): 'pachmadi mp' -> IN
+LLM alias (claude-opus-5-5): 'місто генічеськ' -> UA
+LLM alias (claude-opus-5-5): 'skørping' -> DK
+LLM alias (claude-opus-5-5): '克拉玛依' -> CN
+LLM alias (claude-opus-5-5): 'stalino' -> UA
+LLM alias (claude-opus-5-5): 'marina alta' -> ES
+LLM alias (claude-opus-5-5): 'bahia. brazil' -> BR
+LLM alias (claude-opus-5-5): 'mississppi' -> US
+LLM alias (claude-opus-5-5): '日本・鹿兒島縣' -> JP
+LLM alias (claude-opus-5-5): 'asturias' -> ES
+LLM alias (claude-opus-5-5): 'donetsk region' -> UA
+LLM alias (claude-opus-5-5): 'perambalur' -> IN
+LLM alias (claude-opus-5-5): 'محافظة ميسان' -> IQ
+LLM alias (claude-opus-5-5): 'gramado' -> BR
+LLM alias (claude-opus-5-5): 'papantia' -> MX
+LLM alias (claude-opus-5-5): '英屬香港' -> HK
+LLM alias (claude-opus-5-5): 'pieve dugliara' -> IT
+LLM alias (claude-opus-5-5): '韶关' -> CN
+LLM alias (claude-opus-5-5): '三重县' -> JP
+LLM alias (claude-opus-5-5): '台灣宜蘭縣羅東鎮' -> TW
+LLM alias (claude-opus-5-5): 'pejompongan' -> ID
+LLM alias (claude-opus-5-5): 'western australo' -> AU
+LLM alias (claude-opus-5-5): 'sastre y ortiz' -> AR
+LLM alias (claude-opus-5-5): 'امريكا' -> US
+LLM alias (claude-opus-5-5): 'panama city' -> PA
+LLM alias (claude-opus-5-5): 'mashteuiatsh' -> CA
+LLM alias (claude-opus-5-5): 'khorezm' -> UZ
+LLM alias (claude-opus-5-5): 'l'hospitalet de llobregat' -> ES
+LLM alias (claude-opus-5-5): 'kassel' -> DE
+LLM alias (claude-opus-5-5): '四川省绵阳市' -> CN
+LLM alias (claude-opus-5-5): '中国河北省交河县（今沧州泊头市交河镇）' -> CN
+LLM alias (claude-opus-5-5): 'румыния' -> RO
+LLM alias (claude-opus-5-5): 'potsdam' -> DE
+LLM alias (claude-opus-5-5): 'villedieu-les-poeles-rouffigny' -> FR
+LLM alias (claude-opus-5-5): 'massachusettes' -> US
+LLM alias (claude-opus-5-5): '睢宁' -> CN
+LLM alias (claude-opus-5-5): 'county mayo' -> IE
+LLM alias (claude-opus-5-5): 'żydówek k. włocławka' -> PL
+LLM alias (claude-opus-5-5): '东莞' -> CN
+LLM alias (claude-opus-5-5): 'ixhuatepec' -> MX
+LLM alias (claude-opus-5-5): 'χαϊδάρι' -> GR
+LLM alias (claude-opus-5-5): 'zonguldak' -> TR
+LLM alias (claude-opus-5-5): 'geilenkirchen-germany' -> DE
+LLM alias (claude-opus-5-5): 'cieszanów' -> PL
+LLM alias (claude-opus-5-5): 'ucrania' -> UA
+LLM alias (claude-opus-5-5): 'irauçuba' -> BR
+LLM alias (claude-opus-5-5): 'leiderdorp' -> NL
+LLM alias (claude-opus-5-5): 'r.meedhoo' -> MV
+LLM alias (claude-opus-5-5): 'zürich' -> CH
+LLM alias (claude-opus-5-5): 'с.дарьинско казахстан' -> KZ
+LLM alias (claude-opus-5-5): '青森県' -> JP
+LLM alias (claude-opus-5-5): 'bizkaia' -> ES
+LLM alias (claude-opus-5-5): 'underground secret tunnels in disney land' -> US
+LLM alias (claude-opus-5-5): 'vári ukraine' -> UA
+LLM alias (claude-opus-5-5): 'weyhe niedersachsen' -> DE
+LLM alias (claude-opus-5-5): 'södermanland' -> SE
+LLM alias (claude-opus-5-5): 'blankenberge' -> BE
+LLM alias (claude-opus-5-5): 'volterra' -> IT
+LLM alias (claude-opus-5-5): '宮崎県' -> JP
+LLM alias (claude-opus-5-5): 'fuquay-varina' -> US
+LLM alias (claude-opus-5-5): 'the negherlands' -> NL
+LLM alias (claude-opus-5-5): 'rehamna' -> MA
+LLM alias (claude-opus-5-5): 'sulawesi selatan' -> ID
+LLM alias (claude-opus-5-5): 'bohol' -> PH
+LLM alias (claude-opus-5-5): '世田谷区' -> JP
+LLM alias (claude-opus-5-5): 'südkorea' -> KR
+LLM alias (claude-opus-5-5): 'kartaba' -> LB
+LLM alias (claude-opus-5-5): 'florenz' -> IT
+LLM alias (claude-opus-5-5): 'qing dyansty' -> CN
+LLM alias (claude-opus-5-5): 'cisjordanie' -> PS
+LLM alias (claude-opus-5-5): 'shingle springs' -> US
+LLM alias (claude-opus-5-5): '中国台湾 高雄市' -> TW
+LLM alias (claude-opus-5-5): 'pagadian city' -> PH
+LLM alias (claude-opus-5-5): 'dori burkina faso' -> BF
+LLM alias (claude-opus-5-5): 'soviet civil administration' -> KP
+LLM alias (claude-opus-5-5): '宁安' -> CN
+LLM alias (claude-opus-5-5): 'kentucky united states' -> US
+LLM alias (claude-opus-5-5): 'crimea ukraine' -> UA
+LLM alias (claude-opus-5-5): 'oekraine' -> UA
+LLM alias (claude-opus-5-5): 'kingdom of bavaria german empire' -> DE
+LLM alias (claude-opus-5-5): 'pinotepa nacional' -> MX
+LLM alias (claude-opus-5-5): '澳門' -> MO
+LLM alias (claude-opus-5-5): 'simbabwe' -> ZW
+LLM alias (claude-opus-5-5): 'netherland east indies' -> ID
+LLM alias (claude-opus-5-5): '遵义' -> CN
+LLM alias (claude-opus-5-5): 'kalimantan selatan' -> ID
+LLM alias (claude-opus-5-5): 'ubangi-shari' -> CF
+LLM alias (claude-opus-5-5): 'belgium congo' -> CD
+LLM alias (claude-opus-5-5): 'kütahya' -> TR
+LLM alias (claude-opus-5-5): 'baden-wurttemberg' -> DE
+LLM alias (claude-opus-5-5): 'чернігів' -> UA
+LLM alias (claude-opus-5-5): 'twin peaks' -> US
+LLM alias (claude-opus-5-5): '新北' -> TW
+LLM alias (claude-opus-5-5): 'reino de arabia saudita' -> SA
+LLM alias (claude-opus-5-5): 'tejupilco de hidalgo' -> MX
+LLM alias (claude-opus-5-5): 'eastern leyte' -> PH
+LLM alias (claude-opus-5-5): 'tenggarong. kutai karta' -> ID
+LLM alias (claude-opus-5-5): '北京市 密云区' -> CN
+LLM alias (claude-opus-5-5): 'velbert northrhine-westfalia/germany' -> DE
+LLM alias (claude-opus-5-5): 'new castle' -> US
+LLM alias (claude-opus-5-5): 'maicao' -> CO
+LLM alias (claude-opus-5-5): 'el genovés' -> ES
+LLM alias (claude-opus-5-5): 'cáceres' -> ES
+LLM alias (claude-opus-5-5): 'tx usa' -> US
+LLM alias (claude-opus-5-5): '千叶县' -> JP
+LLM alias (claude-opus-5-5): 'longueuil' -> CA
+LLM alias (claude-opus-5-5): 'transcaspian region' -> TM
+LLM alias (claude-opus-5-5): 'узбекистан' -> UZ
+LLM alias (claude-opus-5-5): '江西省九江市瑞昌市' -> CN
+LLM alias (claude-opus-5-5): '布朗克斯' -> US
+LLM alias (claude-opus-5-5): 'πετρούσα δράμας' -> GR
+LLM alias (claude-opus-5-5): 'gavà barcelona' -> ES
+LLM alias (claude-opus-5-5): 'sizilien' -> IT
+LLM alias (claude-opus-5-5): 'terebovlyanskyi district ukraine' -> UA
+LLM alias (claude-opus-5-5): 'bulukumba' -> ID
+LLM alias (claude-opus-5-5): 'redditch. england' -> GB
+LLM alias (claude-opus-5-5): '경상북도 의성군' -> KR
+LLM alias (claude-opus-5-5): 'tavria province' -> UA
+LLM alias (claude-opus-5-5): 'kottayam' -> IN
+LLM alias (claude-opus-5-5): 'el salva' -> SV
+LLM alias (claude-opus-5-5): 'kápolnásnyék' -> HU
+LLM alias (claude-opus-5-5): 'bastar chandigarh' -> IN
+LLM alias (claude-opus-5-5): 'frimley park hospital' -> GB
+LLM alias (claude-opus-5-5): 'aínsa' -> ES
+LLM alias (claude-opus-5-5): 'gujrat- india' -> IN
+LLM alias (claude-opus-5-5): 'mamsapuram' -> IN
+LLM alias (claude-opus-5-5): '越南 胡志明市' -> VN
+LLM alias (claude-opus-5-5): 'u.s.a he makes sure to make everyone know' -> US
+LLM alias (claude-opus-5-5): 'hidalgo' -> MX
+LLM alias (claude-opus-5-5): 'hospital besar' -> MY
+LLM alias (claude-opus-5-5): 'kopanos imathia' -> GR
+LLM alias (claude-opus-5-5): 'quốc gia việt nam' -> VN
+LLM alias (claude-opus-5-5): 'tiananmen square' -> CN
+LLM alias (claude-opus-5-5): 'casas de guijarro' -> ES
+LLM alias (claude-opus-5-5): 'βουλγαρία' -> BG
+LLM alias (claude-opus-5-5): 'vietnam' -> VN
+LLM alias (claude-opus-5-5): 'lh.naifaru' -> MV
+LLM alias (claude-opus-5-5): 'rumænien' -> RO
+LLM alias (claude-opus-5-5): 'palawan' -> PH
+LLM alias (claude-opus-5-5): 'co' -> CO
+LLM alias (claude-opus-5-5): 'dakar' -> SN
+LLM alias (claude-opus-5-5): 'mesch' -> NL
+LLM alias (claude-opus-5-5): 'peravurani' -> IN
+LLM alias (claude-opus-5-5): 'alatri' -> IT
+LLM alias (claude-opus-5-5): 'staffordshire' -> GB
+LLM alias (claude-opus-5-5): 'украинская сср ссср' -> UA
+LLM alias (claude-opus-5-5): 'stavropolsky krai' -> RU
+LLM alias (claude-opus-5-5): 'tyumen' -> RU
+LLM alias (claude-opus-5-5): 'шатура' -> RU
+LLM alias (claude-opus-5-5): '番禺' -> CN
+LLM alias (claude-opus-5-5): 'ottendorf' -> DE
+LLM alias (claude-opus-5-5): 'papenhoven' -> BE
+LLM alias (claude-opus-5-5): 'kerch' -> UA
+LLM alias (claude-opus-5-5): 'luxenborg' -> LU
+LLM alias (claude-opus-5-5): 'turgutlu/manisa' -> TR
+LLM alias (claude-opus-5-5): '日本 · 山梨県' -> JP
+LLM alias (claude-opus-5-5): '慕尼黑' -> DE
+LLM alias (claude-opus-5-5): 'obernai' -> FR
+LLM alias (claude-opus-5-5): '枣庄' -> CN
+LLM alias (claude-opus-5-5): '常德' -> CN
+LLM alias (claude-opus-5-5): '兵库县' -> JP
+LLM alias (claude-opus-5-5): '吴川' -> CN
+LLM alias (claude-opus-5-5): 'negros occidental' -> PH
+LLM alias (claude-opus-5-5): 'seine' -> FR
+LLM alias (claude-opus-5-5): 'vologodskaya guberniya' -> RU
+LLM alias (claude-opus-5-5): '瓦房店' -> CN
+LLM alias (claude-opus-5-5): '富山県' -> JP
+LLM alias (claude-opus-5-5): '长汀' -> CN
+LLM alias (claude-opus-5-5): 'al bussayah' -> IQ
+LLM alias (claude-opus-5-5): 'hellenthal' -> DE
+LLM alias (claude-opus-5-5): 'saverne' -> FR
+LLM alias (claude-opus-5-5): '新竹' -> TW
+LLM alias (claude-opus-5-5): '通化' -> CN
+LLM alias (claude-opus-5-5): '城口' -> CN
+LLM alias (claude-opus-5-5): '汕尾' -> CN
+LLM alias (claude-opus-5-5): 'hasparren' -> FR
+LLM alias (claude-opus-5-5): 'ilha de são miguel' -> PT
+LLM alias (claude-opus-5-5): 'viriat' -> FR
+LLM alias (claude-opus-5-5): '梅州' -> CN
+LLM alias (claude-opus-5-5): 'guanica' -> PR
+LLM alias (claude-opus-5-5): 'el salvad' -> SV
+LLM alias (claude-opus-5-5): 'gatwick city' -> GB
+LLM alias (claude-opus-5-5): 'edo state' -> NG
+LLM alias (claude-opus-5-5): 'thiruthuraipoondi' -> IN
+LLM alias (claude-opus-5-5): 'ni' -> NI
+LLM alias (claude-opus-5-5): 'madhya prades' -> IN
+LLM alias (claude-opus-5-5): 'vila nova de gaia' -> PT
+LLM alias (claude-opus-5-5): 'стоянівка молдова' -> MD
+LLM alias (claude-opus-5-5): 'i̇skenderun/hatay' -> TR
+LLM alias (claude-opus-5-5): '日本 · 神奈川県 · 横須賀市' -> JP
+LLM alias (claude-opus-5-5): 'всеволожск' -> RU
+LLM alias (claude-opus-5-5): '宁海' -> CN
+LLM alias (claude-opus-5-5): 'louvain-la-neuve' -> BE
+LLM alias (claude-opus-5-5): 'abia st' -> NG
+LLM alias (claude-opus-5-5): '千葉市' -> JP
+LLM alias (claude-opus-5-5): 'hebron kentucky' -> US
+LLM alias (claude-opus-5-5): 'turquía' -> TR
+LLM alias (claude-opus-5-5): 'дніпропетровська область' -> UA
+LLM alias (claude-opus-5-5): 'الخبر' -> SA
+LLM alias (claude-opus-5-5): 'الدمام' -> SA
+LLM alias (claude-opus-5-5): 'kotawaringin barat' -> ID
+LLM alias (claude-opus-5-5): 'san giovanni rotondo' -> IT
+LLM alias (claude-opus-5-5): 'gandhidham' -> IN
+LLM alias (claude-opus-5-5): 'kosomolskij ru' -> RU
+LLM alias (claude-opus-5-5): 'galway' -> IE
+LLM alias (claude-opus-5-5): 'lyugansk volost' -> UA
+LLM alias (claude-opus-5-5): '内蒙古自治区' -> CN
+LLM alias (claude-opus-5-5): 'kurdistan regional' -> IQ
+LLM alias (claude-opus-5-5): 'chanthaburi' -> TH
+LLM alias (claude-opus-5-5): 'davao de oro' -> PH
+LLM alias (claude-opus-5-5): 'halberstadt' -> DE
+LLM alias (claude-opus-5-5): 'abra philippines' -> PH
+LLM alias (claude-opus-5-5): 'asnières-sur-oise' -> FR
+LLM alias (claude-opus-5-5): 'пакистан' -> PK
+LLM alias (claude-opus-5-5): 'santa maria capua vetere' -> IT
+LLM alias (claude-opus-5-5): '湖南省益阳市' -> CN
+LLM alias (claude-opus-5-5): 'port elizabeth eastern cape south african' -> ZA
+LLM alias (claude-opus-5-5): 'nam định' -> VN
+LLM alias (claude-opus-5-5): 'tel aviv' -> IL
+LLM alias (claude-opus-5-5): 'pijnacker' -> NL
+LLM alias (claude-opus-5-5): 'royal stoke university hospital' -> GB
+LLM alias (claude-opus-5-5): 'punjab pakistan' -> PK
+LLM alias (claude-opus-5-5): 'deutsch' -> DE
+LLM alias (claude-opus-5-5): 'zimbabwe ex-rhodesia' -> ZW
+LLM alias (claude-opus-5-5): 'mahabubnagar' -> IN
+LLM alias (claude-opus-5-5): 'congo-brazzaville' -> CG
+LLM alias (claude-opus-5-5): 'mersea island' -> GB
+LLM alias (claude-opus-5-5): 'malappuram' -> IN
+LLM alias (claude-opus-5-5): 'issoire' -> FR
+LLM alias (claude-opus-5-5): '三明' -> CN
+LLM alias (claude-opus-5-5): 'lugau' -> DE
+LLM alias (claude-opus-5-5): 'siverek' -> TR
+LLM alias (claude-opus-5-5): 'барнаул' -> RU
+LLM alias (claude-opus-5-5): 'ковров' -> RU
+LLM alias (claude-opus-5-5): 'г. ковров владимирская область' -> RU
+LLM alias (claude-opus-5-5): 'the faroe islands' -> FO
+LLM alias (claude-opus-5-5): 'гомель' -> BY
+LLM alias (claude-opus-5-5): 'romanian kingdom' -> RO
+LLM alias (claude-opus-5-5): 'pamekasan' -> ID
+LLM alias (claude-opus-5-5): 'manali' -> IN
+LLM alias (claude-opus-5-5): 'république du congo' -> CG
+LLM alias (claude-opus-5-5): 'indian' -> IN
+LLM alias (claude-opus-5-5): 'muimenta' -> ES
+LLM alias (claude-opus-5-5): '日本、秋田県' -> JP
+LLM alias (claude-opus-5-5): 'denny' -> GB
+LLM alias (claude-opus-5-5): 'pékin chine' -> CN
+LLM alias (claude-opus-5-5): 'perez zeledón' -> CR
+LLM alias (claude-opus-5-5): 'venezue' -> VE
+LLM alias (claude-opus-5-5): 'jamkhandi' -> IN
+LLM alias (claude-opus-5-5): 'walker louisiana' -> US
+LLM alias (claude-opus-5-5): 'sabang' -> ID
+LLM alias (claude-opus-5-5): 'haifa/palestine' -> IL
+LLM alias (claude-opus-5-5): 'palangka raya' -> ID
+LLM alias (claude-opus-5-5): 'ciamis jawabarat' -> ID
+LLM alias (claude-opus-5-5): 'praya' -> ID
+LLM alias (claude-opus-5-5): 'balti' -> MD
+LLM alias (claude-opus-5-5): 'alicante spain' -> ES
+LLM alias (claude-opus-5-5): 'saint-vit' -> FR
+LLM alias (claude-opus-5-5): 'ardbil' -> IR
+LLM alias (claude-opus-5-5): 'negara' -> ID
+LLM alias (claude-opus-5-5): 'kuala kapuas' -> ID
+LLM alias (claude-opus-5-5): 'ioannina' -> GR
+LLM alias (claude-opus-5-5): 'la dreams' -> US
+LLM alias (claude-opus-5-5): 'south arcot district madras presidency' -> IN
+LLM alias (claude-opus-5-5): 'saint-laurent-du-maroni' -> GF
+LLM alias (claude-opus-5-5): '辽宁省阜新市' -> CN
+LLM alias (claude-opus-5-5): 'saint vallier' -> FR
+LLM alias (claude-opus-5-5): 'saint-denis' -> FR
+LLM alias (claude-opus-5-5): 'lytkarino' -> RU
+LLM alias (claude-opus-5-5): 'athis-mons' -> FR
+LLM alias (claude-opus-5-5): 'naval base panama canal zone' -> PA
+LLM alias (claude-opus-5-5): 'erode' -> IN
+LLM alias (claude-opus-5-5): 'lajedo do tabocal' -> BR
+LLM alias (claude-opus-5-5): '重庆綦江' -> CN
+LLM alias (claude-opus-5-5): 'keral' -> IN
+LLM alias (claude-opus-5-5): 'مسر' -> EG
+LLM alias (claude-opus-5-5): 'la uruca' -> CR
+LLM alias (claude-opus-5-5): 'são paulo. brazil' -> BR
+LLM alias (claude-opus-5-5): 'thiene' -> IT
+LLM alias (claude-opus-5-5): 'fethiye' -> TR
+LLM alias (claude-opus-5-5): 'ecuado' -> EC
+LLM alias (claude-opus-5-5): 'sant'angelo dei lombardi av' -> IT
+LLM alias (claude-opus-5-5): 'sikar india' -> IN
+LLM alias (claude-opus-5-5): '日本 滋贺县' -> JP
+LLM alias (claude-opus-5-5): 'узбекская' -> UZ
+LLM alias (claude-opus-5-5): '都昌' -> CN
+LLM alias (claude-opus-5-5): '广东省深圳市' -> CN
+LLM alias (claude-opus-5-5): 'aden protectorate' -> YE
+LLM alias (claude-opus-5-5): 'ленинградская область' -> RU
+LLM alias (claude-opus-5-5): 'portland' -> US
+LLM alias (claude-opus-5-5): 'bergisch gladbach' -> DE
+LLM alias (claude-opus-5-5): 'iowa usa' -> US
+LLM alias (claude-opus-5-5): 'nicosia. british cyprus' -> CY
+LLM alias (claude-opus-5-5): 'republic of geneva' -> CH
+LLM alias (claude-opus-5-5): 'şebinkarahisar' -> TR
+LLM alias (claude-opus-5-5): '江苏省兴化市' -> CN
+LLM alias (claude-opus-5-5): 'điện biên' -> VN
+LLM alias (claude-opus-5-5): 'uzbekistan khorezm' -> UZ
+LLM alias (claude-opus-5-5): 'somewhere in wales' -> GB
+LLM alias (claude-opus-5-5): 'br' -> BR
+LLM alias (claude-opus-5-5): 'enugu nigeria' -> NG
+LLM alias (claude-opus-5-5): 'i̇skilip' -> TR
+LLM alias (claude-opus-5-5): 'usvi' -> VI
+LLM alias (claude-opus-5-5): 'altai republic' -> RU
+LLM alias (claude-opus-5-5): 'kisangani' -> CD
+LLM alias (claude-opus-5-5): 'guapimirim' -> BR
+LLM alias (claude-opus-5-5): 'с. авратин волочиського району хмельницької області' -> UA
+LLM alias (claude-opus-5-5): 'azov-black sea krai' -> RU
+LLM alias (claude-opus-5-5): 'castilla la mancha spain' -> ES
+LLM alias (claude-opus-5-5): 'dayal bagh agra uttar pradesh' -> IN
+LLM alias (claude-opus-5-5): 'la cueva de cotui' -> DO
+LLM alias (claude-opus-5-5): 'gilgit-baltistan' -> PK
+LLM alias (claude-opus-5-5): 'с. ільці верховинського району івано-франківської області' -> UA
+LLM alias (claude-opus-5-5): 'тульская область' -> RU
+LLM alias (claude-opus-5-5): 'eastern kurdistan' -> IR
+LLM alias (claude-opus-5-5): 'southern kurdistan' -> IQ
+LLM alias (claude-opus-5-5): 'rostock' -> DE
+LLM alias (claude-opus-5-5): '461 baliabil chotoghosta charghosta manikganj sadar manikganj dhaka' -> BD
+LLM alias (claude-opus-5-5): 'rivolta d'adda cr' -> IT
+LLM alias (claude-opus-5-5): 'челябинская область' -> RU
+LLM alias (claude-opus-5-5): 'goma' -> CD
+LLM alias (claude-opus-5-5): 'угорщина' -> HU
+LLM alias (claude-opus-5-5): 'вологодская область' -> RU
+LLM alias (claude-opus-5-5): 'тобольская губерния' -> RU
+LLM alias (claude-opus-5-5): 'lenger' -> KZ
+LLM alias (claude-opus-5-5): 'las palmas de gran canaria' -> ES
+LLM alias (claude-opus-5-5): 'ututu in arochukwu lga abia state' -> NG
+LLM alias (claude-opus-5-5): '圣彼得堡' -> RU
+LLM alias (claude-opus-5-5): 'kushchevskaya' -> RU
+LLM alias (claude-opus-5-5): 'bodenwerder' -> DE
+LLM alias (claude-opus-5-5): 'narol' -> PL
+LLM alias (claude-opus-5-5): 'грузія' -> GE
+LLM alias (claude-opus-5-5): 'bingen am rhein' -> DE
+LLM alias (claude-opus-5-5): 'jeur solapur' -> IN
+LLM alias (claude-opus-5-5): 'south africa ex-union of south africa' -> ZA
+LLM alias (claude-opus-5-5): 'sirohi rajasthan' -> IN
+LLM alias (claude-opus-5-5): 'muğla / menteşe' -> TR
+LLM alias (claude-opus-5-5): 'neemuch' -> IN
+LLM alias (claude-opus-5-5): 'sikar' -> IN
