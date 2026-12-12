@@ -1,0 +1,644 @@
+-- check-country-llm-aliases.sql
+-- run on vaugouindb (container damp-vaugouin-com-mariadb-1) at 2026-12-12 09:12:13 +0100
+--
++-------------------------------------------------------------------------------------------------------------+------------------+---------+
+| COUNTRY_OF_BIRTH_LONG                                                                                       | COUNTRY_OF_BIRTH | PERSONS |
++-------------------------------------------------------------------------------------------------------------+------------------+---------+
+| vietnam                                                                                                     | VN               |     935 |
+| tx                                                                                                          | US               |      47 |
+| los angeles                                                                                                 | US               |      39 |
+| island                                                                                                      | IS               |      25 |
+| valencia                                                                                                    | ES               |      24 |
+| america                                                                                                     | US               |      18 |
+| kurdistan region                                                                                            | IQ               |      17 |
+| san francisco bay area                                                                                      | US               |       8 |
+| southern california                                                                                         | US               |       7 |
+| 山形県                                                                                                      | JP               |       7 |
+| cidade do méxico                                                                                            | MX               |       6 |
+| ida-viru county                                                                                             | EE               |       6 |
+| kingdom of mysore                                                                                           | IN               |       6 |
+| 克拉玛依                                                                                                    | CN               |       6 |
+| 静岡県                                                                                                      | JP               |       6 |
+| punjab pakistan                                                                                             | PK               |       5 |
+| zurich                                                                                                      | CH               |       5 |
+| hertfordshire                                                                                               | GB               |       4 |
+| kingdom of travancore                                                                                       | IN               |       4 |
+| ukrainian people's republic                                                                                 | UA               |       4 |
+| baden-württemberg                                                                                           | DE               |       3 |
+| castelló                                                                                                    | ES               |       3 |
+| hi                                                                                                          | US               |       3 |
+| koishikawa-ku                                                                                               | JP               |       3 |
+| kurdistan regional                                                                                          | IQ               |       3 |
+| l'hospitalet de llobregat                                                                                   | ES               |       3 |
+| lääne-viru county                                                                                           | EE               |       3 |
+| qing dynasty                                                                                                | CN               |       3 |
+| sant'angelo dei lombardi av                                                                                 | IT               |       3 |
+| seine                                                                                                       | FR               |       3 |
+| ucrânia                                                                                                     | UA               |       3 |
+| việt nam cộng hòa                                                                                           | VN               |       3 |
+| франція                                                                                                     | FR               |       3 |
+| 三明                                                                                                        | CN               |       3 |
+| 中国台湾 高雄市                                                                                             | TW               |       3 |
+| 千叶县                                                                                                      | JP               |       3 |
+| 和歌山県                                                                                                    | JP               |       3 |
+| 宮崎県                                                                                                      | JP               |       3 |
+| 长野县                                                                                                      | JP               |       3 |
+| albany creek                                                                                                | AU               |       2 |
+| alicante                                                                                                    | ES               |       2 |
+| ardbil                                                                                                      | IR               |       2 |
+| asturias                                                                                                    | ES               |       2 |
+| br                                                                                                          | BR               |       2 |
+| dayal bagh agra uttar pradesh                                                                               | IN               |       2 |
+| detroit                                                                                                     | US               |       2 |
+| ecuado                                                                                                      | EC               |       2 |
+| fran                                                                                                        | FR               |       2 |
+| frimley park hospital                                                                                       | GB               |       2 |
+| gavà barcelona                                                                                              | ES               |       2 |
+| gramado                                                                                                     | BR               |       2 |
+| ia                                                                                                          | US               |       2 |
+| jinja                                                                                                       | UG               |       2 |
+| kazakh soviet socialist republic                                                                            | KZ               |       2 |
+| kentucky united states                                                                                      | US               |       2 |
+| kuban                                                                                                       | RU               |       2 |
+| kütahya                                                                                                     | TR               |       2 |
+| la cueva de cotui                                                                                           | DO               |       2 |
+| leiderdorp                                                                                                  | NL               |       2 |
+| lugo                                                                                                        | ES               |       2 |
+| narsingdi                                                                                                   | BD               |       2 |
+| nola                                                                                                        | US               |       2 |
+| north sumatera                                                                                              | ID               |       2 |
+| nsw                                                                                                         | AU               |       2 |
+| pagadian city                                                                                               | PH               |       2 |
+| panama city                                                                                                 | PA               |       2 |
+| perez zeledón                                                                                               | CR               |       2 |
+| rehamna                                                                                                     | MA               |       2 |
+| reino de arabia saudita                                                                                     |                  |       2 |
+| reino de arabia saudita                                                                                     | SA               |       2 |
+| santiago de chile                                                                                           | CL               |       2 |
+| shimla                                                                                                      | IN               |       2 |
+| soviet civil administration                                                                                 | KP               |       2 |
+| südkorea                                                                                                    | KR               |       2 |
+| tenggarong. kutai karta                                                                                     | ID               |       2 |
+| thiene                                                                                                      | IT               |       2 |
+| viriat                                                                                                      | FR               |       2 |
+| vologodskaya guberniya                                                                                      | RU               |       2 |
+| volterra                                                                                                    | IT               |       2 |
+| westchester county                                                                                          | US               |       2 |
+| zenta                                                                                                       | RS               |       2 |
+| іспанія                                                                                                     | ES               |       2 |
+| туреччина                                                                                                   | TR               |       2 |
+| узбекистан                                                                                                  | UZ               |       2 |
+| чернігів                                                                                                    | UA               |       2 |
+| 三重县                                                                                                      | JP               |       2 |
+| 兵库县                                                                                                      | JP               |       2 |
+| 加拿大                                                                                                      | CA               |       2 |
+| 埼玉县                                                                                                      | JP               |       2 |
+| 富山県                                                                                                      | JP               |       2 |
+| 島根県                                                                                                      | JP               |       2 |
+| 德国                                                                                                        | DE               |       2 |
+| 日本 · 山梨県                                                                                               | JP               |       2 |
+| 澳門                                                                                                        | MO               |       2 |
+| 群馬県                                                                                                      | JP               |       2 |
+| 青森県                                                                                                      | JP               |       2 |
+| 461 baliabil chotoghosta charghosta manikganj sadar manikganj dhaka                                         | BD               |       1 |
+| a coruña                                                                                                    | ES               |       1 |
+| a town bordering the hauts-de-seine department                                                              | FR               |       1 |
+| abia st                                                                                                     | NG               |       1 |
+| abra philippines                                                                                            | PH               |       1 |
+| aden protectorate                                                                                           | YE               |       1 |
+| aínsa                                                                                                       | ES               |       1 |
+| al bussayah                                                                                                 | IQ               |       1 |
+| alatri                                                                                                      | IT               |       1 |
+| albergaria-a-velha                                                                                          | PT               |       1 |
+| alicante spain                                                                                              | ES               |       1 |
+| altai republic                                                                                              | RU               |       1 |
+| anantapuram                                                                                                 | IN               |       1 |
+| ancient greece                                                                                              | GR               |       1 |
+| artvin arhavi                                                                                               | TR               |       1 |
+| asahan                                                                                                      | ID               |       1 |
+| asia minor                                                                                                  | TR               |       1 |
+| asnières-sur-oise                                                                                           | FR               |       1 |
+| äthiopien                                                                                                   | ET               |       1 |
+| athis-mons                                                                                                  | FR               |       1 |
+| auf juist                                                                                                   | DE               |       1 |
+| augsburg                                                                                                    | DE               |       1 |
+| aurillac                                                                                                    | FR               |       1 |
+| azagra navarra españa                                                                                       | ES               |       1 |
+| azerbaijani ssr                                                                                             | AZ               |       1 |
+| azov-black sea krai                                                                                         | RU               |       1 |
+| bahia. brazil                                                                                               | BR               |       1 |
+| balti                                                                                                       | MD               |       1 |
+| baracaldo vizcaya                                                                                           | ES               |       1 |
+| barłogi                                                                                                     | PL               |       1 |
+| bastar chandigarh                                                                                           | IN               |       1 |
+| bastia umbra                                                                                                | IT               |       1 |
+| behynce beje                                                                                                | SK               |       1 |
+| beirut                                                                                                      | LB               |       1 |
+| belarusian people's republic                                                                                | BY               |       1 |
+| belgium congo                                                                                               | CD               |       1 |
+| belzig                                                                                                      | DE               |       1 |
+| bergisch gladbach                                                                                           | DE               |       1 |
+| bingen am rhein                                                                                             | DE               |       1 |
+| bình thuận                                                                                                  | VN               |       1 |
+| biswanath chariali                                                                                          | IN               |       1 |
+| bizkaia                                                                                                     | ES               |       1 |
+| blankenberge                                                                                                | BE               |       1 |
+| bodenwerder                                                                                                 | DE               |       1 |
+| bohol                                                                                                       | PH               |       1 |
+| brooklyn                                                                                                    | US               |       1 |
+| brunswick                                                                                                   | DE               |       1 |
+| bulukumba                                                                                                   | ID               |       1 |
+| cáceres                                                                                                     | ES               |       1 |
+| capua                                                                                                       | IT               |       1 |
+| casas de guijarro                                                                                           | ES               |       1 |
+| castelo branco                                                                                              | PT               |       1 |
+| castilla la mancha spain                                                                                    | ES               |       1 |
+| ceded and conquered provinces                                                                               | IN               |       1 |
+| central jawa                                                                                                | ID               |       1 |
+| central provinces                                                                                           | IN               |       1 |
+| chanthaburi                                                                                                 | TH               |       1 |
+| chinas                                                                                                      | CN               |       1 |
+| chong-tash                                                                                                  | KG               |       1 |
+| ciamis jawabarat                                                                                            | ID               |       1 |
+| cieszanów                                                                                                   | PL               |       1 |
+| cisjordanie                                                                                                 | PS               |       1 |
+| co                                                                                                          | CO               |       1 |
+| colombo                                                                                                     | LK               |       1 |
+| commonwealth of the philippines                                                                             | PH               |       1 |
+| congo-brazzaville                                                                                           | CG               |       1 |
+| costa d'avorio                                                                                              | CI               |       1 |
+| county mayo                                                                                                 | IE               |       1 |
+| crimea ukraine                                                                                              | UA               |       1 |
+| crown colony of malta                                                                                       | MT               |       1 |
+| dakar                                                                                                       | SN               |       1 |
+| dambořice                                                                                                   | CZ               |       1 |
+| davao de oro                                                                                                | PH               |       1 |
+| debř nad jizerou                                                                                            | CZ               |       1 |
+| democratic republic of georgia                                                                              | GE               |       1 |
+| denny                                                                                                       | GB               |       1 |
+| département de constantine algérie                                                                          | DZ               |       1 |
+| deutsch                                                                                                     | DE               |       1 |
+| deutsch-rasselwitz                                                                                          | PL               |       1 |
+| deutsch-südwestafrika heute namibia                                                                         | NA               |       1 |
+| donetsk region                                                                                              | UA               |       1 |
+| dori burkina faso                                                                                           | BF               |       1 |
+| drnovice u vyškova                                                                                          | CZ               |       1 |
+| drohobych                                                                                                   | UA               |       1 |
+| điện biên                                                                                                   | VN               |       1 |
+| eastern kurdistan                                                                                           | IR               |       1 |
+| eastern leyte                                                                                               | PH               |       1 |
+| eastern rumelia                                                                                             | BG               |       1 |
+| edo state                                                                                                   | NG               |       1 |
+| el genovés                                                                                                  | ES               |       1 |
+| el salva                                                                                                    | SV               |       1 |
+| el salvad                                                                                                   | SV               |       1 |
+| elfenbeinküste                                                                                              | CI               |       1 |
+| elisabethpol governorate                                                                                    | AZ               |       1 |
+| elisavetpolskaya guberniya                                                                                  | AZ               |       1 |
+| elizavetgrad                                                                                                | UA               |       1 |
+| englane                                                                                                     | GB               |       1 |
+| eniseyskaya guberniya                                                                                       | RU               |       1 |
+| ennepetal                                                                                                   | DE               |       1 |
+| enugu nigeria                                                                                               | NG               |       1 |
+| erode                                                                                                       | IN               |       1 |
+| estland                                                                                                     | EE               |       1 |
+| ferdos                                                                                                      | IR               |       1 |
+| fethiye                                                                                                     | TR               |       1 |
+| florenz                                                                                                     | IT               |       1 |
+| florida u.s.a                                                                                               | US               |       1 |
+| french india                                                                                                | IN               |       1 |
+| french morocco                                                                                              | MA               |       1 |
+| fuquay-varina                                                                                               | US               |       1 |
+| galway                                                                                                      | IE               |       1 |
+| gandhidham                                                                                                  | IN               |       1 |
+| gatwick city                                                                                                | GB               |       1 |
+| gauteng south africa                                                                                        | ZA               |       1 |
+| gävleborgs län                                                                                              | SE               |       1 |
+| gdh. vaadhoo                                                                                                | MV               |       1 |
+| geilenkirchen-germany                                                                                       | DE               |       1 |
+| georgische ssr                                                                                              | GE               |       1 |
+| german democratic germany                                                                                   | DE               |       1 |
+| gilgit-baltistan                                                                                            | PK               |       1 |
+| gnoien                                                                                                      | DE               |       1 |
+| golzow mittelmark                                                                                           | DE               |       1 |
+| goma                                                                                                        | CD               |       1 |
+| gomelskaya guberniya                                                                                        | BY               |       1 |
+| greec                                                                                                       | GR               |       1 |
+| groet                                                                                                       | NL               |       1 |
+| groß friedrich bei kriescht                                                                                 | PL               |       1 |
+| guanica                                                                                                     | PR               |       1 |
+| guapimirim                                                                                                  | BR               |       1 |
+| gujrat- india                                                                                               | IN               |       1 |
+| gyula                                                                                                       | HU               |       1 |
+| haifa/palestine                                                                                             | IL               |       1 |
+| halberstadt                                                                                                 | DE               |       1 |
+| hasparren                                                                                                   | FR               |       1 |
+| hauts-de-france                                                                                             | FR               |       1 |
+| hebron kentucky                                                                                             | US               |       1 |
+| hellenthal                                                                                                  | DE               |       1 |
+| helmsdorf                                                                                                   | DE               |       1 |
+| helsted                                                                                                     | DK               |       1 |
+| henrique de carvalho                                                                                        | AO               |       1 |
+| herzegovina                                                                                                 | BA               |       1 |
+| hidalgo                                                                                                     | MX               |       1 |
+| holmsunds församling                                                                                        | SE               |       1 |
+| hospital besar                                                                                              | MY               |       1 |
+| huesca                                                                                                      | ES               |       1 |
+| ilha de são miguel                                                                                          | PT               |       1 |
+| imereti governorate                                                                                         | GE               |       1 |
+| in andhra pradesh                                                                                           | IN               |       1 |
+| indian                                                                                                      | IN               |       1 |
+| ioannina                                                                                                    | GR               |       1 |
+| iowa usa                                                                                                    | US               |       1 |
+| iranian azerbaijan                                                                                          | IR               |       1 |
+| irauçuba                                                                                                    | BR               |       1 |
+| i̇skenderun/hatay                                                                                           | TR               |       1 |
+| i̇skilip                                                                                                    | TR               |       1 |
+| isle of arran                                                                                               | GB               |       1 |
+| issoire                                                                                                     | FR               |       1 |
+| ita                                                                                                         | IT               |       1 |
+| itally                                                                                                      | IT               |       1 |
+| itororó                                                                                                     | BR               |       1 |
+| ivano-frankivsk region                                                                                      | UA               |       1 |
+| ivanovskaya oblast                                                                                          | RU               |       1 |
+| ixhuatepec                                                                                                  | MX               |       1 |
+| jackson hole                                                                                                | US               |       1 |
+| jamkhandi                                                                                                   | IN               |       1 |
+| japão                                                                                                       | JP               |       1 |
+| jeur solapur                                                                                                | IN               |       1 |
+| kadirli                                                                                                     | TR               |       1 |
+| kakkanad                                                                                                    | IN               |       1 |
+| kalimantan selatan                                                                                          | ID               |       1 |
+| kanwal                                                                                                      | AU               |       1 |
+| kápolnásnyék                                                                                                | HU               |       1 |
+| kartaba                                                                                                     | LB               |       1 |
+| kasachischen sozialistischen sowjetrepublik                                                                 | KZ               |       1 |
+| kassel                                                                                                      | DE               |       1 |
+| keral                                                                                                       | IN               |       1 |
+| kerch                                                                                                       | UA               |       1 |
+| khar'kovskaya guberniya                                                                                     | UA               |       1 |
+| kharkovsksya guberniya                                                                                      | UA               |       1 |
+| khorezm                                                                                                     | UZ               |       1 |
+| kingdom of bavaria german empire                                                                            | DE               |       1 |
+| kingdom of the netherlands                                                                                  | NL               |       1 |
+| kisangani                                                                                                   | CD               |       1 |
+| kiscigánd                                                                                                   | HU               |       1 |
+| kopanos imathia                                                                                             | GR               |       1 |
+| kosomolskij ru                                                                                              | RU               |       1 |
+| kotawaringin barat                                                                                          | ID               |       1 |
+| kottayam                                                                                                    | IN               |       1 |
+| kuala kapuas                                                                                                | ID               |       1 |
+| kuckerneese                                                                                                 | RU               |       1 |
+| kushchevskaya                                                                                               | RU               |       1 |
+| kutaisskaya guberniya                                                                                       | GE               |       1 |
+| la dreams                                                                                                   | US               |       1 |
+| la uruca                                                                                                    | CR               |       1 |
+| lajedo do tabocal                                                                                           | BR               |       1 |
+| landkreis hirschberg im riesengebirge                                                                       | PL               |       1 |
+| las palmas de gran canaria                                                                                  | ES               |       1 |
+| leicestershire                                                                                              | GB               |       1 |
+| lenger                                                                                                      | KZ               |       1 |
+| lh.naifaru                                                                                                  | MV               |       1 |
+| loiret                                                                                                      | FR               |       1 |
+| longueuil                                                                                                   | CA               |       1 |
+| louvain-la-neuve                                                                                            | BE               |       1 |
+| lubná u rakovníka                                                                                           | CZ               |       1 |
+| lugau                                                                                                       | DE               |       1 |
+| luhansk people's republic                                                                                   | UA               |       1 |
+| luras                                                                                                       | IT               |       1 |
+| luxenborg                                                                                                   | LU               |       1 |
+| lytkarino                                                                                                   | RU               |       1 |
+| lyugansk volost                                                                                             | UA               |       1 |
+| łabiszyn                                                                                                    | PL               |       1 |
+| madhya prades                                                                                               | IN               |       1 |
+| madras province                                                                                             | IN               |       1 |
+| madurai                                                                                                     | IN               |       1 |
+| maglaj                                                                                                      | BA               |       1 |
+| mahabubnagar                                                                                                | IN               |       1 |
+| maicao                                                                                                      | CO               |       1 |
+| malappuram                                                                                                  | IN               |       1 |
+| malé                                                                                                        | MV               |       1 |
+| mamsapuram                                                                                                  | IN               |       1 |
+| manali                                                                                                      | IN               |       1 |
+| manchukuo                                                                                                   | CN               |       1 |
+| margraten                                                                                                   | NL               |       1 |
+| marina alta                                                                                                 | ES               |       1 |
+| marokko                                                                                                     | MA               |       1 |
+| mashteuiatsh                                                                                                | CA               |       1 |
+| massachusettes                                                                                              | US               |       1 |
+| massachussetts                                                                                              | US               |       1 |
+| mersea island                                                                                               | GB               |       1 |
+| mesch                                                                                                       | NL               |       1 |
+| minas ger                                                                                                   | BR               |       1 |
+| ming dynasty                                                                                                | CN               |       1 |
+| miranda de ebro                                                                                             | ES               |       1 |
+| mississppi                                                                                                  | US               |       1 |
+| montanera                                                                                                   | IT               |       1 |
+| monte do carmo                                                                                              | BR               |       1 |
+| muğla / menteşe                                                                                             | TR               |       1 |
+| muimenta                                                                                                    | ES               |       1 |
+| musiri                                                                                                      | IN               |       1 |
+| nagorno-karabakh                                                                                            | AZ               |       1 |
+| nam định                                                                                                    | VN               |       1 |
+| narol                                                                                                       | PL               |       1 |
+| naval base panama canal zone                                                                                | PA               |       1 |
+| neemuch                                                                                                     | IN               |       1 |
+| negara                                                                                                      | ID               |       1 |
+| negros occidental                                                                                           | PH               |       1 |
+| netherland east indies                                                                                      | ID               |       1 |
+| new castle                                                                                                  | US               |       1 |
+| ni                                                                                                          | NI               |       1 |
+| nicosia. british cyprus                                                                                     | CY               |       1 |
+| nigera                                                                                                      | NG               |       1 |
+| nordrhein-westfalen                                                                                         | DE               |       1 |
+| north macedonia ottoman empire                                                                              | MK               |       1 |
+| north rhine-westphalia                                                                                      | DE               |       1 |
+| northern rhodesia                                                                                           | ZM               |       1 |
+| northwest indiana                                                                                           | US               |       1 |
+| obernai                                                                                                     | FR               |       1 |
+| oberschlesien                                                                                               | PL               |       1 |
+| oberstein/nahe                                                                                              | DE               |       1 |
+| occupied manchuria                                                                                          | CN               |       1 |
+| oekraine                                                                                                    | UA               |       1 |
+| oer-erkenschwick                                                                                            | DE               |       1 |
+| ottendorf                                                                                                   | DE               |       1 |
+| pachmadi mp                                                                                                 | IN               |       1 |
+| pajuacaran michocan mexico                                                                                  | MX               |       1 |
+| palangka raya                                                                                               | ID               |       1 |
+| palawan                                                                                                     | PH               |       1 |
+| pamekasan                                                                                                   | ID               |       1 |
+| pampanga                                                                                                    | PH               |       1 |
+| papantia                                                                                                    | MX               |       1 |
+| papenhoven                                                                                                  | BE               |       1 |
+| papua nya guinea                                                                                            | PG               |       1 |
+| pejompongan                                                                                                 | ID               |       1 |
+| pékin chine                                                                                                 | CN               |       1 |
+| pennsylvanie                                                                                                | US               |       1 |
+| perambalur                                                                                                  | IN               |       1 |
+| peravurani                                                                                                  | IN               |       1 |
+| permskaya oblast                                                                                            | RU               |       1 |
+| persian empire                                                                                              | IR               |       1 |
+| pieve dugliara                                                                                              | IT               |       1 |
+| pijnacker                                                                                                   | NL               |       1 |
+| pinotepa nacional                                                                                           | MX               |       1 |
+| pisino                                                                                                      | HR               |       1 |
+| poltavskaya guberniya                                                                                       | UA               |       1 |
+| port elizabeth eastern cape south african                                                                   | ZA               |       1 |
+| portland                                                                                                    | US               |       1 |
+| potsdam                                                                                                     | DE               |       1 |
+| praya                                                                                                       | ID               |       1 |
+| preßburg                                                                                                    | SK               |       1 |
+| protectorat français de tunisie                                                                             | TN               |       1 |
+| qing dyansty                                                                                                | CN               |       1 |
+| qing empire                                                                                                 | CN               |       1 |
+| quốc gia việt nam                                                                                           | VN               |       1 |
+| r.meedhoo                                                                                                   | MV               |       1 |
+| rajhrad                                                                                                     | CZ               |       1 |
+| rajhrad u brna                                                                                              | CZ               |       1 |
+| redditch. england                                                                                           | GB               |       1 |
+| reichsgau sudetenland                                                                                       | CZ               |       1 |
+| republic of artsakh                                                                                         | AZ               |       1 |
+| republic of geneva                                                                                          | CH               |       1 |
+| république du congo                                                                                         | CG               |       1 |
+| rivolta d'adda cr                                                                                           | IT               |       1 |
+| romanian kingdom                                                                                            | RO               |       1 |
+| rostock                                                                                                     | DE               |       1 |
+| royal stoke university hospital                                                                             | GB               |       1 |
+| rufford                                                                                                     | GB               |       1 |
+| rumænien                                                                                                    | RO               |       1 |
+| russia present poland                                                                                       | PL               |       1 |
+| russian                                                                                                     | RU               |       1 |
+| rybinsk                                                                                                     | RU               |       1 |
+| rybnaya sloboda laishevskogo uyezda kazanskoy gubernii                                                      | RU               |       1 |
+| sabang                                                                                                      | ID               |       1 |
+| sahagún león españa                                                                                         | ES               |       1 |
+| saint vallier                                                                                               | FR               |       1 |
+| saint-barthélémy                                                                                            | BL               |       1 |
+| saint-denis                                                                                                 | FR               |       1 |
+| saint-étienne-de-baïgorry; pyrénées-atlantiques; france                                                     | FR               |       1 |
+| saint-laurent-du-maroni                                                                                     | GF               |       1 |
+| saint-vit                                                                                                   | FR               |       1 |
+| saint‑amant‑tallende; puy‑de‑dôme; france                                                                   | FR               |       1 |
+| san giovanni rotondo                                                                                        | IT               |       1 |
+| san pedro mixtepic mexico                                                                                   | MX               |       1 |
+| santa maria capua vetere                                                                                    | IT               |       1 |
+| são paulo. brazil                                                                                           | BR               |       1 |
+| sastre y ortiz                                                                                              | AR               |       1 |
+| saverne                                                                                                     | FR               |       1 |
+| schleswig                                                                                                   | DE               |       1 |
+| schloss nitau bei riga                                                                                      | LV               |       1 |
+| schweden                                                                                                    | SE               |       1 |
+| şebinkarahisar                                                                                              | TR               |       1 |
+| serêkaniyê                                                                                                  | SY               |       1 |
+| shingle springs                                                                                             | US               |       1 |
+| siebenbürgen                                                                                                | RO               |       1 |
+| sikar                                                                                                       | IN               |       1 |
+| sikar india                                                                                                 | IN               |       1 |
+| simbabwe                                                                                                    | ZW               |       1 |
+| sirohi rajasthan                                                                                            | IN               |       1 |
+| siverek                                                                                                     | TR               |       1 |
+| sizilien                                                                                                    | IT               |       1 |
+| skotschau                                                                                                   | PL               |       1 |
+| skørping                                                                                                    | DK               |       1 |
+| socialist soviet republic of azerbaijan                                                                     | AZ               |       1 |
+| södermanland                                                                                                | SE               |       1 |
+| solund                                                                                                      | NO               |       1 |
+| somewhere in wales                                                                                          | GB               |       1 |
+| south africa ex-union of south africa                                                                       | ZA               |       1 |
+| south arcot district madras presidency                                                                      | IN               |       1 |
+| southern kurdistan                                                                                          | IQ               |       1 |
+| srebrenica                                                                                                  | BA               |       1 |
+| staffordshire                                                                                               | GB               |       1 |
+| stalino                                                                                                     | UA               |       1 |
+| stavropolsky krai                                                                                           | RU               |       1 |
+| sudetenland                                                                                                 | CZ               |       1 |
+| sulawesi selatan                                                                                            | ID               |       1 |
+| sumatra                                                                                                     | ID               |       1 |
+| sumy                                                                                                        | UA               |       1 |
+| swed                                                                                                        | SE               |       1 |
+| syrien                                                                                                      | SY               |       1 |
+| tangier international zone                                                                                  | MA               |       1 |
+| taufkirchen bayern                                                                                          | DE               |       1 |
+| tavria province                                                                                             | UA               |       1 |
+| teicha                                                                                                      | DE               |       1 |
+| tejupilco de hidalgo                                                                                        | MX               |       1 |
+| tel aviv                                                                                                    | IL               |       1 |
+| tennesse                                                                                                    | US               |       1 |
+| terebovlyanskyi district ukraine                                                                            | UA               |       1 |
+| thanjavur district                                                                                          | IN               |       1 |
+| the faroe islands                                                                                           | FO               |       1 |
+| the negherlands                                                                                             | NL               |       1 |
+| thiruthuraipoondi                                                                                           | IN               |       1 |
+| tiananmen square                                                                                            | CN               |       1 |
+| tokugawa shōgunate                                                                                          | JP               |       1 |
+| transcaspian region                                                                                         | TM               |       1 |
+| turgaiskaya guberniya                                                                                       | KZ               |       1 |
+| turgutlu/manisa                                                                                             | TR               |       1 |
+| turquía                                                                                                     | TR               |       1 |
+| twin peaks                                                                                                  | US               |       1 |
+| tx usa                                                                                                      | US               |       1 |
+| tyne and wear                                                                                               | GB               |       1 |
+| tyumen                                                                                                      | RU               |       1 |
+| u.s.a he makes sure to make everyone know                                                                   | US               |       1 |
+| ubangi-shari                                                                                                | CF               |       1 |
+| ukrainische ssr                                                                                             | UA               |       1 |
+| underground secret tunnels in disney land                                                                   | US               |       1 |
+| urals                                                                                                       | RU               |       1 |
+| ussr republic of georgia                                                                                    | GE               |       1 |
+| ussr udmurtia                                                                                               | RU               |       1 |
+| usvi                                                                                                        | VI               |       1 |
+| ututu in arochukwu lga abia state                                                                           | NG               |       1 |
+| uzbekistan khorezm                                                                                          | UZ               |       1 |
+| vargas                                                                                                      | VE               |       1 |
+| vári ukraine                                                                                                | UA               |       1 |
+| velbert northrhine-westfalia/germany                                                                        | DE               |       1 |
+| venezue                                                                                                     | VE               |       1 |
+| vila nova de gaia                                                                                           | PT               |       1 |
+| villedieu-les-poeles-rouffigny                                                                              | FR               |       1 |
+| volhynia                                                                                                    | UA               |       1 |
+| walker louisiana                                                                                            | US               |       1 |
+| western australo                                                                                            | AU               |       1 |
+| weyhe niedersachsen                                                                                         | DE               |       1 |
+| wiltshire                                                                                                   | GB               |       1 |
+| województwo bracławskie                                                                                     | UA               |       1 |
+| wv                                                                                                          | US               |       1 |
+| zambrów                                                                                                     | PL               |       1 |
+| zella-mehlis                                                                                                | DE               |       1 |
+| zimbabwe ex-rhodesia                                                                                        | ZW               |       1 |
+| zonguldak                                                                                                   | TR               |       1 |
+| zschornewitz                                                                                                | DE               |       1 |
+| żydówek k. włocławka                                                                                        | PL               |       1 |
+| βουλγαρία                                                                                                   | BG               |       1 |
+| κοζάνης                                                                                                     | GR               |       1 |
+| κομοτηνή                                                                                                    | GR               |       1 |
+| πετρούσα δράμας                                                                                             | GR               |       1 |
+| χαϊδάρι                                                                                                     | GR               |       1 |
+| барнаул                                                                                                     | RU               |       1 |
+| волинська губернія україна                                                                                  | UA               |       1 |
+| вологодская область                                                                                         | RU               |       1 |
+| всеволожск                                                                                                  | RU               |       1 |
+| г. ковров владимирская область                                                                              | RU               |       1 |
+| гомель                                                                                                      | BY               |       1 |
+| грузія                                                                                                      | GE               |       1 |
+| д. пашня каргасокского района томской области ссср                                                          | RU               |       1 |
+| дніпропетровська область                                                                                    | UA               |       1 |
+| индия                                                                                                       | IN               |       1 |
+| кіровоградська область                                                                                      | UA               |       1 |
+| ковров                                                                                                      | RU               |       1 |
+| ленинградская область                                                                                       | RU               |       1 |
+| місто генічеськ                                                                                             | UA               |       1 |
+| могилів-подільський                                                                                         | UA               |       1 |
+| німеччина                                                                                                   | DE               |       1 |
+| пакистан                                                                                                    | PK               |       1 |
+| ростовская обл. ссср                                                                                        | RU               |       1 |
+| рсфср                                                                                                       | RU               |       1 |
+| румыния                                                                                                     | RO               |       1 |
+| с. авратин волочиського району хмельницької області                                                         | UA               |       1 |
+| с. ільці верховинського району івано-франківської області                                                   | UA               |       1 |
+| с.дарьинско казахстан                                                                                       | KZ               |       1 |
+| стоянівка молдова                                                                                           | MD               |       1 |
+| тобольская губерния                                                                                         | RU               |       1 |
+| тульская область                                                                                            | RU               |       1 |
+| угорщина                                                                                                    | HU               |       1 |
+| узбекская                                                                                                   | UZ               |       1 |
+| украинская сср ссср                                                                                         | UA               |       1 |
+| урср нині донецька область україни                                                                          | UA               |       1 |
+| усср                                                                                                        | UA               |       1 |
+| челябинская область                                                                                         | RU               |       1 |
+| шатура                                                                                                      | RU               |       1 |
+| японія                                                                                                      | JP               |       1 |
+| טירת הכרמל                                                                                                  | IL               |       1 |
+| الخبر                                                                                                       | SA               |       1 |
+| الدمام                                                                                                      | SA               |       1 |
+| امريكا                                                                                                      | US               |       1 |
+| محافظة ميسان                                                                                                | IQ               |       1 |
+| مسر                                                                                                         | EG               |       1 |
+| 世田谷区                                                                                                    | JP               |       1 |
+| 东莞                                                                                                        | CN               |       1 |
+| 中华人民共和国河北省                                                                                        | CN               |       1 |
+| 中国河北省交河县（今沧州泊头市交河镇）                                                                      | CN               |       1 |
+| 中国湖北省潜江市                                                                                            | CN               |       1 |
+| 中國陝西臨汾                                                                                                | CN               |       1 |
+| 京都市                                                                                                      | JP               |       1 |
+| 佐賀県                                                                                                      | JP               |       1 |
+| 内蒙古自治区                                                                                                | CN               |       1 |
+| 加拿大温哥华                                                                                                | CA               |       1 |
+| 北京市 密云区                                                                                               | CN               |       1 |
+| 千葉市                                                                                                      | JP               |       1 |
+| 南韓                                                                                                        | KR               |       1 |
+| 台灣宜蘭縣羅東鎮                                                                                            | TW               |       1 |
+| 吴川                                                                                                        | CN               |       1 |
+| 四川省绵阳市                                                                                                | CN               |       1 |
+| 圣彼得堡                                                                                                    | RU               |       1 |
+| 城南市                                                                                                      | KR               |       1 |
+| 城口                                                                                                        | CN               |       1 |
+| 大分県                                                                                                      | JP               |       1 |
+| 宁安                                                                                                        | CN               |       1 |
+| 宁海                                                                                                        | CN               |       1 |
+| 巴黎                                                                                                        | FR               |       1 |
+| 布朗克斯                                                                                                    | US               |       1 |
+| 常德                                                                                                        | CN               |       1 |
+| 广东省深圳市                                                                                                | CN               |       1 |
+| 慕尼黑                                                                                                      | DE               |       1 |
+| 新北                                                                                                        | TW               |       1 |
+| 新泻县                                                                                                      | JP               |       1 |
+| 新竹                                                                                                        | TW               |       1 |
+| 日本 · 神奈川県 · 横須賀市                                                                                  | JP               |       1 |
+| 日本 滋贺县                                                                                                 | JP               |       1 |
+| 日本・鹿兒島縣                                                                                              | JP               |       1 |
+| 日本、秋田県                                                                                                | JP               |       1 |
+| 日本·福冈县·北九州市                                                                                        | JP               |       1 |
+| 日本东京都                                                                                                  | JP               |       1 |
+| 東京都町田市                                                                                                | JP               |       1 |
+| 枣庄                                                                                                        | CN               |       1 |
+| 栃木県                                                                                                      | JP               |       1 |
+| 梅州                                                                                                        | CN               |       1 |
+| 汕尾                                                                                                        | CN               |       1 |
+| 江苏省兴化市                                                                                                | CN               |       1 |
+| 江西省九江市瑞昌市                                                                                          | CN               |       1 |
+| 湖南省益阳市                                                                                                | CN               |       1 |
+| 瓦房店                                                                                                      | CN               |       1 |
+| 番禺                                                                                                        | CN               |       1 |
+| 益田市                                                                                                      | JP               |       1 |
+| 睢宁                                                                                                        | CN               |       1 |
+| 英屬香港                                                                                                    | HK               |       1 |
+| 越南 胡志明市                                                                                               | VN               |       1 |
+| 辽宁省阜新市                                                                                                | CN               |       1 |
+| 通化                                                                                                        | CN               |       1 |
+| 遵义                                                                                                        | CN               |       1 |
+| 都昌                                                                                                        | CN               |       1 |
+| 重庆綦江                                                                                                    | CN               |       1 |
+| 锡林郭勒                                                                                                    | CN               |       1 |
+| 长汀                                                                                                        | CN               |       1 |
+| 青森県三沢市                                                                                                | JP               |       1 |
+| 韶关                                                                                                        | CN               |       1 |
+| 경상남도 통영군                                                                                             | KR               |       1 |
+| 경상북도 의성군                                                                                             | KR               |       1 |
++-------------------------------------------------------------------------------------------------------------+------------------+---------+
++------------------------------+------------------+-----------+-------------------------------+------------------------------------------+
+| COUNTRY_OF_BIRTH_LONG        | COUNTRY_OF_BIRTH | ID_PERSON | NAME                          | PLACE_OF_BIRTH                           |
++------------------------------+------------------+-----------+-------------------------------+------------------------------------------+
+| brunswick                    | DE               |     26912 | Ernst Fritz Fürbringer        | Brunswick                                |
+| co                           | CO               |   5813632 | Michael Gardner               | Ridgway, CO                              |
+| hospital besar               | MY               |   5600845 | Zaydrian Shawn                | Hospital Besar                           |
+| island                       | IS               |     18818 | Tómas Lemarquis               | Reykjavík, Island                        |
+| island                       | IS               |     18819 | Þröstur Leó Gunnarsson        | Reykjavík, Island                        |
+| island                       | IS               |     80921 | Egill Ólafsson                | Reykjavík, Island                        |
+| island                       | IS               |    234893 | Andri Steinn                  | Reykjavík, Island                        |
+| island                       | IS               |    236777 | Elva Ósk Ólafsdóttir          | Island                                   |
+| island                       | IS               |    238164 | Jóhannes Haukur Jóhannesson   | Hafnarfjörður, Island                    |
+| island                       | IS               |   1065016 | Thorvaldur Kristjansson       | Reykjavík, Island                        |
+| island                       | IS               |   1114142 | Nanna Kristín Magnúsdóttir    | Reykjavík, Island                        |
+| lugo                         | ES               |   1430354 | Xosé Barato                   | Guitiriz, Lugo                           |
+| lugo                         | ES               |   5695505 | David Vilares                 | Becerreá, Lugo                           |
+| nagorno-karabakh             | AZ               |   2703881 | Arkadiy Arzumanyan            | Shusha, Nagorno-Karabakh, Russian Empire |
+| naval base panama canal zone | PA               |   6403873 | Alexis Texas                  | Naval Base Panama Canal Zone             |
+| ni                           | NI               |   6026612 | Ifyzion                       | Ogoja,Cross Rivers State, Ni             |
+| panama city                  | PA               |   3698925 | Sandra Eleta                  | Panama City                              |
+| panama city                  | PA               |   6276293 | Gerardo Maloney               | Panama City                              |
+| papenhoven                   | BE               |   5913081 | Ties Ruber                    | Papenhoven                               |
+| portland                     | US               |   6474842 | Tyler Coombs                  | Portland                                 |
+| republic of artsakh          | AZ               |   1271963 | Don Askarian                  | Stepanakert, Republic of Artsakh         |
+| saint-barthélémy             | BL               |     87425 | Robert Liensol                | Saint-Barthélémy                         |
+| saint-denis                  | FR               |   6370835 | Jean-Yves Augros              | Saint-Denis                              |
++------------------------------+------------------+-----------+-------------------------------+------------------------------------------+
