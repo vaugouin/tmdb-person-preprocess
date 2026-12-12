@@ -824,6 +824,13 @@ try:
                         cp.f_setservervariable("strtmdbpersonpreprocesscountryofbirthfailedcount",str(lngfailed),"Count of PLACE_OF_BIRTH row failed",0)
                         cp.f_setservervariable("strtmdbpersonpreprocesscountryllmcalls",str(min(lngcountryllmcalls,lngcountryllmmaxcalls)),"Count of LLM calls of the country-of-birth fallback in the last run (" + _country_llm_model_label() + ", cap " + str(lngcountryllmmaxcalls) + ")",0)
                         cp.f_setservervariable("strtmdbpersonpreprocesscountryllmaliasesadded",str(lngcountryllmaliasesadded),"Count of T_WC_COUNTRY aliases written from an LLM answer in the last run",0)
+                        # Also printed, because the two server variables above only hold the
+                        # last run: the first full pass with the fallback on (2026-12-11, 609
+                        # aliases) lost its call count four hours later, when the nightly
+                        # incremental run overwrote it. Calls minus aliases is the number of
+                        # places the model could not place; they are asked again at the next
+                        # run that meets them, since only a valid answer is stored.
+                        print(f"COUNTRY_OF_BIRTH LLM fallback ({_country_llm_model_label()}): {min(lngcountryllmcalls,lngcountryllmmaxcalls)} calls, {lngcountryllmaliasesadded} aliases written, cap {lngcountryllmmaxcalls}", flush=True)
                         # Written here and nowhere else: reaching this line means the whole
                         # window was read. An exception below leaves the watermark where it
                         # was, so the next run repeats the work instead of stepping over it.
