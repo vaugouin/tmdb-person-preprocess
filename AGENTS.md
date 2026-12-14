@@ -65,7 +65,7 @@ See README § Running with Docker and the `Dockerfile`. Pass credentials at runt
 ---
 
 **Last Updated**: 2026-12-14
-**Current Version**: 1.0.18
+**Current Version**: 1.0.19
 
 ## Backlog (Nestor second-brain)
 
